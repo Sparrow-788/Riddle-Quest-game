@@ -1,602 +1,602 @@
 [
   {
     "id": 1,
-    "question": "A college IT administrator connects 30 lab workstations and two network laser printers to a central switch so students can exchange project files and share printing hardware using agreed communication protocols. What fundamental concept does this setup illustrate?",
+    "question": "What is Artificial Intelligence (AI)?",
     "options": [
-      "A computer network",
-      "A standalone mainframe processor",
-      "A peripheral serial bus extension",
-      "An analog circuit switch"
+      "Making machines perform tasks that normally require human intelligence",
+      "Only storing information on a computer",
+      "Creating computer hardware",
+      "Connecting computers to the internet"
     ],
-    "answer": "A computer network",
-    "category": "Network Foundations"
+    "answer": "Making machines perform tasks that normally require human intelligence",
+    "category": "AI Fundamentals"
   },
   {
     "id": 2,
-    "question": "A student pairs their wireless Bluetooth earbuds with their smartphone to listen to an online lecture while walking across campus. Which network classification best describes this short-range personal device connection?",
+    "question": "Which of these is an example of AI?",
     "options": [
-      "PAN (Personal Area Network)",
-      "LAN (Local Area Network)",
-      "MAN (Metropolitan Area Network)",
-      "WAN (Wide Area Network)"
+      "A voice assistant answering a question",
+      "A normal light switch",
+      "A USB cable",
+      "A printed book"
     ],
-    "answer": "PAN (Personal Area Network)",
-    "category": "Network Types"
+    "answer": "A voice assistant answering a question",
+    "category": "AI Fundamentals"
   },
   {
     "id": 3,
-    "question": "A global university system connects its main campus network in Mumbai with satellite learning centers across London, Singapore, and New York over telecommunication provider circuits. Which network classification describes this global infrastructure?",
+    "question": "What is the main goal of AI?",
     "options": [
-      "WAN (Wide Area Network)",
-      "LAN (Local Area Network)",
-      "PAN (Personal Area Network)",
-      "CAN (Campus Area Network)"
+      "To help machines perform intelligent tasks",
+      "To make computers heavier",
+      "To replace the internet",
+      "To increase screen brightness"
     ],
-    "answer": "WAN (Wide Area Network)",
-    "category": "Network Types"
+    "answer": "To help machines perform intelligent tasks",
+    "category": "AI Fundamentals"
   },
   {
     "id": 4,
-    "question": "In a Cisco Packet Tracer classroom lab, a student places eight desktop computers and connects each one with a dedicated straight-through cable to ports on a single central Cisco 2960 switch. Which physical topology has the student constructed?",
+    "question": "Which technology helps a phone recognise a user's face?",
     "options": [
-      "Star Topology",
-      "Bus Topology",
-      "Ring Topology",
-      "Mesh Topology"
+      "Artificial Intelligence",
+      "A spreadsheet",
+      "A printer driver",
+      "A file manager"
     ],
-    "answer": "Star Topology",
-    "category": "Network Topologies"
+    "answer": "Artificial Intelligence",
+    "category": "AI Fundamentals"
   },
   {
     "id": 5,
-    "question": "A network engineer is inspecting legacy industrial automation equipment where multiple sensor nodes are linked to a single continuous coaxial backbone cable terminated with resistors at both ends. Which topology is this?",
+    "question": "What is an AI chatbot?",
     "options": [
-      "Bus Topology",
-      "Star Topology",
-      "Mesh Topology",
-      "Ring Topology"
+      "A program that can communicate with users",
+      "A computer cooling system",
+      "A type of keyboard",
+      "A network cable"
     ],
-    "answer": "Bus Topology",
-    "category": "Network Topologies"
+    "answer": "A program that can communicate with users",
+    "category": "AI Fundamentals"
   },
   {
     "id": 6,
-    "question": "A critical financial data center requires high availability so that if any transmission line fails, data traffic can immediately follow alternative redundant physical paths directly between servers. Which topology satisfies this requirement?",
+    "question": "Which of these is a common use of AI?",
     "options": [
-      "Mesh Topology",
-      "Bus Topology",
-      "Star Topology",
-      "Tree Topology"
+      "Recommending movies and music",
+      "Charging a phone battery",
+      "Printing paper",
+      "Formatting a USB drive"
     ],
-    "answer": "Mesh Topology",
-    "category": "Network Topologies"
+    "answer": "Recommending movies and music",
+    "category": "AI Fundamentals"
   },
   {
     "id": 7,
-    "question": "During a networking seminar, an instructor emphasizes the foundational Golden Rule that differentiates Layer-2 and Layer-3 devices in a network design. Which statement correctly captures this rule?",
+    "question": "What does AI stand for?",
     "options": [
-      "A switch connects devices within a LAN; a router connects different networks",
-      "A router connects devices within a LAN; a switch connects different networks",
-      "A hub connects devices across WANs; a router connects devices inside a PAN",
-      "A bridge connects multiple WANs; a switch connects disparate IP subnets"
+      "Artificial Intelligence",
+      "Automatic Internet",
+      "Advanced Information",
+      "Applied Interface"
     ],
-    "answer": "A switch connects devices within a LAN; a router connects different networks",
-    "category": "Networking Devices"
+    "answer": "Artificial Intelligence",
+    "category": "AI Fundamentals"
   },
   {
     "id": 8,
-    "question": "A lab instructor replaces an old legacy network hub with a Cisco Catalyst Layer-2 switch. When PC1 sends a frame to PC2, how does the switch handle the transmission differently compared to the hub?",
+    "question": "Can AI be used to understand human language?",
     "options": [
-      "The switch forwards the frame only to the port where PC2 is connected using its MAC table",
-      "The switch broadcasts the incoming frame out of every active port on the device",
-      "The switch converts the Ethernet frame into a wireless radio broadcast",
-      "The switch increments the TTL and routes the frame based on destination IP address"
+      "Yes, using language-processing techniques",
+      "No, AI can only calculate numbers",
+      "Only when disconnected from computers",
+      "No, language cannot be processed by computers"
     ],
-    "answer": "The switch forwards the frame only to the port where PC2 is connected using its MAC table",
-    "category": "Networking Devices"
+    "answer": "Yes, using language-processing techniques",
+    "category": "AI Fundamentals"
   },
   {
     "id": 9,
-    "question": "An enterprise network has two separate Ethernet LAN segments on the same floor. A network administrator installs a device that inspects incoming frames and filters traffic based on physical MAC addresses so local traffic does not cross unnecessarily. Which device is this?",
+    "question": "What is Machine Learning (ML)?",
     "options": [
-      "Bridge",
-      "Repeater",
-      "Analog Modem",
-      "Passive Hub"
+      "A method that allows computers to learn patterns from data",
+      "A method for repairing computers",
+      "A type of computer screen",
+      "A way to connect printers"
     ],
-    "answer": "Bridge",
-    "category": "Networking Devices"
+    "answer": "A method that allows computers to learn patterns from data",
+    "category": "Machine Learning"
   },
   {
     "id": 10,
-    "question": "A technician runs a copper Ethernet cable to an outbuilding located 140 meters away, exceeding the standard 100-meter distance limit and causing signal degradation. Which hardware device should be installed mid-span to regenerate the electrical signals?",
+    "question": "Which of these is an example of Machine Learning?",
     "options": [
-      "Repeater",
-      "Router",
-      "Firewall",
-      "Bridge"
+      "An email system identifying spam messages",
+      "A basic calculator adding two numbers",
+      "A keyboard typing letters",
+      "A monitor displaying a picture"
     ],
-    "answer": "Repeater",
-    "category": "Networking Devices"
+    "answer": "An email system identifying spam messages",
+    "category": "Machine Learning"
   },
   {
     "id": 11,
-    "question": "A security engineer inspects an edge gateway device deployed between the corporate LAN and the public Internet. The device inspects incoming packets and blocks unauthorized connection requests based on defined access control lists. Which device is this?",
+    "question": "What is data used for in Machine Learning?",
     "options": [
-      "Firewall",
-      "Layer-2 Switch",
-      "Multiport Hub",
-      "Repeater"
+      "To help a model learn patterns",
+      "To increase computer weight",
+      "To replace the operating system",
+      "To switch off the computer"
     ],
-    "answer": "Firewall",
-    "category": "Networking Devices"
+    "answer": "To help a model learn patterns",
+    "category": "Machine Learning"
   },
   {
     "id": 12,
-    "question": "In Cisco Packet Tracer, a student needs to connect a desktop computer (FastEthernet0) to a port on a Cisco 2960 switch. According to traditional cabling rules for connecting different device types, which cable should be selected?",
+    "question": "What is a machine learning model?",
     "options": [
-      "Straight-through copper cable",
-      "Crossover copper cable",
-      "Console rollover cable",
-      "Fiber optic patch cable"
+      "A system trained to find patterns and make predictions",
+      "A physical computer cabinet",
+      "A type of internet cable",
+      "A document editor"
     ],
-    "answer": "Straight-through copper cable",
-    "category": "Physical Layer & Cabling"
+    "answer": "A system trained to find patterns and make predictions",
+    "category": "Machine Learning"
   },
   {
     "id": 13,
-    "question": "A lab assistant connects two legacy Cisco 2960 switches directly together trunk port to trunk port without Auto-MDI/MDIX enabled. Traditionally, which cable type is required when interconnecting similar device types?",
+    "question": "What is supervised learning?",
     "options": [
-      "Crossover cable",
-      "Straight-through cable",
-      "Console cable",
-      "Coaxial cable"
+      "Learning from data that includes correct answers or labels",
+      "Learning without using any data",
+      "Learning only by switching computers on and off",
+      "Learning by copying computer files"
     ],
-    "answer": "Crossover cable",
-    "category": "Physical Layer & Cabling"
+    "answer": "Learning from data that includes correct answers or labels",
+    "category": "Machine Learning"
   },
   {
     "id": 14,
-    "question": "A network administrator brings a new Cisco ISR router out of the box. Before assigning an IP address, the administrator connects an RJ-45 to USB rollover cable from their laptop to the management port on the router. What cable type is this?",
+    "question": "What is unsupervised learning?",
     "options": [
-      "Console cable",
-      "Straight-through cable",
-      "Crossover cable",
-      "Fiber optic cable"
+      "Finding patterns in data without given labels",
+      "Learning only from labelled answers",
+      "Writing every prediction manually",
+      "Training a computer using a keyboard"
     ],
-    "answer": "Console cable",
-    "category": "Physical Layer & Cabling"
+    "answer": "Finding patterns in data without given labels",
+    "category": "Machine Learning"
   },
   {
     "id": 15,
-    "question": "A campus backbone link connects two buildings 2 kilometers apart requiring 10 Gbps transmission speeds immune to electromagnetic interference. Why does the engineering team deploy fiber optic cabling instead of twisted-pair copper Ethernet?",
+    "question": "What is a prediction in Machine Learning?",
     "options": [
-      "Fiber optic uses pulses of light, supporting significantly higher bandwidth over long distances",
-      "Fiber optic uses copper conductors that eliminate electrical grounding requirements",
-      "Fiber optic cabling can be crimped directly with standard RJ-45 modular plugs",
-      "Fiber optic cable operates at half-duplex to prevent collision domains"
+      "An output estimated by a trained model",
+      "A computer's physical location",
+      "A saved password",
+      "A type of network cable"
     ],
-    "answer": "Fiber optic uses pulses of light, supporting significantly higher bandwidth over long distances",
-    "category": "Physical Layer & Cabling"
+    "answer": "An output estimated by a trained model",
+    "category": "Machine Learning"
   },
   {
     "id": 16,
-    "question": "In a Packet Tracer lab, PC0 is configured with IP 192.168.1.1 (mask 255.255.255.0) and PC1 is configured with 192.168.2.2 (mask 255.255.255.0). Both are plugged into the same switch with no default gateway configured. Why does ping 192.168.2.2 from PC0 fail?",
+    "question": "Why is a model tested after training?",
     "options": [
-      "The PCs are on different logical IP subnets and require a router to forward packets between them",
-      "Layer-2 switches only forward frames if both computers use dynamic DHCP addressing",
-      "The straight-through cables must be swapped for crossover cables to enable ICMP",
-      "Cisco 2960 switches automatically block all ping traffic by default"
+      "To check how well it works on data it has not learned from",
+      "To change the computer wallpaper",
+      "To delete the training data",
+      "To increase the file size"
     ],
-    "answer": "The PCs are on different logical IP subnets and require a router to forward packets between them",
-    "category": "Packet Tracer & Labs"
+    "answer": "To check how well it works on data it has not learned from",
+    "category": "Machine Learning"
   },
   {
     "id": 17,
-    "question": "A student downloads and installs Wireshark on a Windows workstation to inspect live network packets. During installation, the setup wizard prompts the student to install Npcap. What essential capability does Npcap provide?",
+    "question": "What is Deep Learning?",
     "options": [
-      "It enables live packet capturing and network sniffing on Windows network interfaces",
-      "It automatically decrypts TLS encrypted HTTPS web browser traffic",
-      "It serves as a local DHCP server assigning IP configurations to Wireshark",
-      "It simulates virtual routers and switches inside the Wireshark application"
+      "A type of Machine Learning that uses multi-layer neural networks",
+      "A method of connecting computers",
+      "A type of database",
+      "A programming editor"
     ],
-    "answer": "It enables live packet capturing and network sniffing on Windows network interfaces",
-    "category": "Wireshark & Packet Analysis"
+    "answer": "A type of Machine Learning that uses multi-layer neural networks",
+    "category": "Deep Learning"
   },
   {
     "id": 18,
-    "question": "A student opens Command Prompt and executes ping 8.8.8.8 while running a live Wireshark packet capture. Which display filter should the student enter into Wireshark search bar to isolate only the ping Echo Request and Reply packets?",
+    "question": "What is an artificial neural network inspired by?",
     "options": [
-      "icmp",
-      "ping",
-      "echo",
-      "arp"
+      "The way connected neurons work in the human brain",
+      "The structure of a keyboard",
+      "The design of a printer",
+      "The shape of a computer mouse"
     ],
-    "answer": "icmp",
-    "category": "Wireshark & Packet Analysis"
+    "answer": "The way connected neurons work in the human brain",
+    "category": "Deep Learning"
   },
   {
     "id": 19,
-    "question": "While testing DNS resolution in a lab, an engineer runs nslookup google.com in the terminal and captures the network exchange in Wireshark. Which display filter isolates the domain lookup queries and server responses?",
+    "question": "What is a neuron in an artificial neural network?",
     "options": [
-      "dns",
-      "nslookup",
-      "domain",
-      "udp.port == 80"
+      "A small processing unit that receives and passes information",
+      "A physical computer fan",
+      "A type of file",
+      "A network switch"
     ],
-    "answer": "dns",
-    "category": "Wireshark & Packet Analysis"
+    "answer": "A small processing unit that receives and passes information",
+    "category": "Deep Learning"
   },
   {
     "id": 20,
-    "question": "A student uses the classroom mnemonic 'All People Seem To Need Data Processing' to remember the 7 layers of the OSI model. Which layer sequence from top (Layer 7) to bottom (Layer 1) corresponds to this mnemonic?",
+    "question": "What is a neural network layer?",
     "options": [
-      "Application, Presentation, Session, Transport, Network, Data Link, Physical",
-      "Application, Session, Presentation, Transport, Network, Data Link, Physical",
-      "Physical, Data Link, Network, Transport, Session, Presentation, Application",
-      "Application, Transport, Internet, Network Access, Session, Presentation, Physical"
+      "A group of units that process information",
+      "A computer screen protector",
+      "A folder on a computer",
+      "A type of internet connection"
     ],
-    "answer": "Application, Presentation, Session, Transport, Network, Data Link, Physical",
-    "category": "OSI Model"
+    "answer": "A group of units that process information",
+    "category": "Deep Learning"
   },
   {
     "id": 21,
-    "question": "When comparing network architectures, an instructor asks which layers of the 7-layer OSI model are combined into the single Application layer of the 4-layer TCP/IP Internet model. What is the correct answer?",
+    "question": "Which task commonly uses Deep Learning?",
     "options": [
-      "Application, Presentation, and Session",
-      "Transport, Network, and Application",
-      "Data Link, Network, and Transport",
-      "Physical, Data Link, and Session"
+      "Recognising objects in images",
+      "Connecting a power cable",
+      "Changing a file name",
+      "Printing a document"
     ],
-    "answer": "Application, Presentation, and Session",
-    "category": "OSI vs TCP/IP"
+    "answer": "Recognising objects in images",
+    "category": "Deep Learning"
   },
   {
     "id": 22,
-    "question": "In the TCP/IP 4-layer model, which layer corresponds to the physical cabling, Wi-Fi radio transmissions, Ethernet framing, and MAC addressing (OSI Layers 1 and 2)?",
+    "question": "What is the relationship between AI, ML and Deep Learning?",
     "options": [
-      "Network Access Layer",
-      "Internet Layer",
-      "Transport Layer",
-      "Application Layer"
+      "Deep Learning is part of ML, and ML is part of AI",
+      "AI is part of Deep Learning, which is part of ML",
+      "They are completely unrelated",
+      "ML and AI mean exactly the same thing"
     ],
-    "answer": "Network Access Layer",
-    "category": "TCP/IP Model"
+    "answer": "Deep Learning is part of ML, and ML is part of AI",
+    "category": "Deep Learning"
   },
   {
     "id": 23,
-    "question": "In the TCP/IP model, which layer handles logical device addressing, packet routing across networks, and diagnostic messaging via protocols like IPv4, IPv6, and ICMP?",
+    "question": "What is Generative AI?",
     "options": [
-      "Internet Layer",
-      "Network Access Layer",
-      "Transport Layer",
-      "Application Layer"
+      "AI that can create new content such as text, images or audio",
+      "AI that only stores files",
+      "A tool used only to repair hardware",
+      "A system that only connects networks"
     ],
-    "answer": "Internet Layer",
-    "category": "TCP/IP Model"
+    "answer": "AI that can create new content such as text, images or audio",
+    "category": "Generative AI"
   },
   {
     "id": 24,
-    "question": "A software developer observes how an HTTP GET message is prepared for transmission down the protocol stack. What is the correct chronological sequence of Protocol Data Units (PDUs) as data is encapsulated?",
+    "question": "Which of these is an example of Generative AI output?",
     "options": [
-      "Data -> Segment -> Packet -> Frame -> Bits",
-      "Data -> Packet -> Segment -> Frame -> Bits",
-      "Data -> Frame -> Packet -> Segment -> Bits",
-      "Bits -> Frame -> Packet -> Segment -> Data"
+      "A newly generated picture from a text description",
+      "A copied folder",
+      "A computer's serial number",
+      "A Wi-Fi password"
     ],
-    "answer": "Data -> Segment -> Packet -> Frame -> Bits",
-    "category": "OSI vs TCP/IP"
+    "answer": "A newly generated picture from a text description",
+    "category": "Generative AI"
   },
   {
     "id": 25,
-    "question": "An IPv4 address such as 192.168.1.10 is composed of 32 bits divided into two logical sections. What are these two fundamental sections called?",
+    "question": "Which task can a Generative AI tool perform?",
     "options": [
-      "Network part and Host part",
-      "MAC part and IP part",
-      "Domain part and Port part",
-      "Segment part and Frame part"
+      "Write a short story",
+      "Physically repair a laptop",
+      "Replace a broken screen",
+      "Connect a loose cable"
     ],
-    "answer": "Network part and Host part",
-    "category": "Classful Addressing"
+    "answer": "Write a short story",
+    "category": "Generative AI"
   },
   {
     "id": 26,
-    "question": "A network administrator inspects an IPv4 address 172.16.5.4 assigned to an internal server. Based on its first octet (172), which IPv4 address class does this address belong to?",
+    "question": "What is ChatGPT an example of?",
     "options": [
-      "Class B (128-191)",
-      "Class A (1-126)",
-      "Class C (192-223)",
-      "Class D (224-239)"
+      "A Generative AI chatbot",
+      "A computer operating system",
+      "A network router",
+      "A programming language"
     ],
-    "answer": "Class B (128-191)",
-    "category": "Classful Addressing"
+    "answer": "A Generative AI chatbot",
+    "category": "Generative AI"
   },
   {
     "id": 27,
-    "question": "A technician examines host address 192.168.10.25. Since 192 falls in Class C (192-223) with default mask 255.255.255.0, what are the network address and host ID?",
+    "question": "Can Generative AI create images from text prompts?",
     "options": [
-      "Network is 192.168.10.0 and Host ID is 25",
-      "Network is 192.168.0.0 and Host ID is 10.25",
-      "Network is 192.0.0.0 and Host ID is 168.10.25",
-      "Network is 192.168.10.25 and Host ID is 0"
+      "Yes",
+      "No, it can only create spreadsheets",
+      "Only after printing the text",
+      "Only without an internet connection"
     ],
-    "answer": "Network is 192.168.10.0 and Host ID is 25",
-    "category": "Classful Addressing"
+    "answer": "Yes",
+    "category": "Generative AI"
   },
   {
     "id": 28,
-    "question": "A video streaming service uses an address in the range 224.0.0.0 to 239.255.255.255 (leading bits 1110) to deliver a live video stream to multiple subscribed hosts simultaneously. Which address class is designed for multicast?",
+    "question": "What does a Generative AI model learn during training?",
     "options": [
-      "Class D",
-      "Class A",
-      "Class B",
-      "Class E"
+      "Patterns and relationships in its training data",
+      "The user's computer password",
+      "The physical shape of a keyboard",
+      "How to increase internet speed"
     ],
-    "answer": "Class D",
-    "category": "Classful Addressing"
+    "answer": "Patterns and relationships in its training data",
+    "category": "Generative AI"
   },
   {
     "id": 29,
-    "question": "A developer suspects their computer network interface card driver is corrupted. They open a command prompt and run ping 127.0.0.1. What special IPv4 function does this address serve?",
+    "question": "What is one limitation of Generative AI?",
     "options": [
-      "Loopback address for local TCP/IP protocol stack testing",
-      "Default gateway broadcast address for LAN routers",
-      "Automatic Private IP Addressing (APIPA) failover",
-      "Public DNS root server query address"
+      "It can sometimes produce incorrect information",
+      "It always gives perfectly correct answers",
+      "It cannot process any text",
+      "It only works with numbers"
     ],
-    "answer": "Loopback address for local TCP/IP protocol stack testing",
-    "category": "Classful Addressing"
+    "answer": "It can sometimes produce incorrect information",
+    "category": "Generative AI"
   },
   {
     "id": 30,
-    "question": "A home Wi-Fi router assigns connected laptops addresses in the 192.168.1.0/24 range. Why are addresses in 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16 not routable directly over the public Internet?",
+    "question": "Which of these is a responsible way to use Generative AI?",
     "options": [
-      "They are designated private IPv4 address ranges reserved for internal networks under RFC 1918",
-      "They are reserved exclusively for government military installations",
-      "They lack the 32-bit formatting required by public Internet routers",
-      "They can only be used with fiber optic media rather than copper Wi-Fi"
+      "Check important answers before relying on them",
+      "Share private passwords with it",
+      "Assume every answer is always correct",
+      "Use generated information without checking it"
     ],
-    "answer": "They are designated private IPv4 address ranges reserved for internal networks under RFC 1918",
-    "category": "Classful Addressing"
+    "answer": "Check important answers before relying on them",
+    "category": "Generative AI"
   },
   {
     "id": 31,
-    "question": "A network engineer starts with a Class C network 192.168.1.0/24 (default mask 255.255.255.0) and borrows 2 host bits to create subnets. What is the new prefix length and how many subnets are created?",
+    "question": "What does LLM stand for?",
     "options": [
-      "New mask /26 (255.255.255.192) creating 2^2 = 4 subnets",
-      "New mask /25 (255.255.255.128) creating 2^1 = 2 subnets",
-      "New mask /27 (255.255.255.224) creating 2^3 = 8 subnets",
-      "New mask /28 (255.255.255.240) creating 2^4 = 16 subnets"
+      "Large Language Model",
+      "Long Learning Machine",
+      "Logical Language Method",
+      "Large Link Manager"
     ],
-    "answer": "New mask /26 (255.255.255.192) creating 2^2 = 4 subnets",
-    "category": "Subnetting & CIDR"
+    "answer": "Large Language Model",
+    "category": "LLMs and Tokens"
   },
   {
     "id": 32,
-    "question": "In the subnetted network 192.168.1.0/26, 6 host bits remain in each subnet. Using the formula 2^h - 2, how many assignable host IP addresses are available in each /26 subnet?",
+    "question": "What is an LLM mainly designed to work with?",
     "options": [
-      "62 usable hosts (2^6 - 2 = 64 - 2)",
-      "64 usable hosts (2^6)",
-      "30 usable hosts (2^5 - 2)",
-      "126 usable hosts (2^7 - 2)"
+      "Human language and text",
+      "Electrical wiring",
+      "Computer screens",
+      "Printer cartridges"
     ],
-    "answer": "62 usable hosts (2^6 - 2 = 64 - 2)",
-    "category": "Subnetting & CIDR"
+    "answer": "Human language and text",
+    "category": "LLMs and Tokens"
   },
   {
     "id": 33,
-    "question": "When 192.168.1.0/24 is split into /26 subnets, the second subnet has network ID 192.168.1.64/26. What is the valid usable host range and broadcast address for this second subnet?",
+    "question": "What is a token in an AI language model?",
     "options": [
-      "Usable hosts .65 to .126 and Broadcast .127",
-      "Usable hosts .64 to .127 and Broadcast .128",
-      "Usable hosts .1 to .62 and Broadcast .63",
-      "Usable hosts .65 to .128 and Broadcast .129"
+      "A small piece of text processed by the model",
+      "A computer password",
+      "A type of processor",
+      "A network address"
     ],
-    "answer": "Usable hosts .65 to .126 and Broadcast .127",
-    "category": "Subnetting & CIDR"
+    "answer": "A small piece of text processed by the model",
+    "category": "LLMs and Tokens"
   },
   {
     "id": 34,
-    "question": "Why did modern network engineering transition from rigid classful addressing (Class A /8, Class B /16, Class C /24) to Classless Inter-Domain Routing (CIDR)?",
+    "question": "Can a token represent a whole word or part of a word?",
     "options": [
-      "CIDR uses arbitrary variable-length prefixes (/20, /25, /27) to eliminate IP waste and support route aggregation",
-      "CIDR increases the size of IPv4 addresses from 32 bits to 64 bits",
-      "CIDR eliminates the need for default gateway routers on enterprise LANs",
-      "CIDR enforces static manual addressing across all endpoint workstations"
+      "Yes",
+      "No, every token must be one full word",
+      "Only a number",
+      "Only a punctuation mark"
     ],
-    "answer": "CIDR uses arbitrary variable-length prefixes (/20, /25, /27) to eliminate IP waste and support route aggregation",
-    "category": "Subnetting & CIDR"
+    "answer": "Yes",
+    "category": "LLMs and Tokens"
   },
   {
     "id": 35,
-    "question": "An ISP assigns an organization the block 192.168.10.0/24. The engineer divides this block using a new prefix of /27. How many borrowed bits are there, and how many /27 subnets are produced?",
+    "question": "Why are tokens important in an LLM?",
     "options": [
-      "3 borrowed bits (27 - 24), producing 2^3 = 8 subnets",
-      "2 borrowed bits (26 - 24), producing 2^2 = 4 subnets",
-      "4 borrowed bits (28 - 24), producing 2^4 = 16 subnets",
-      "5 borrowed bits (29 - 24), producing 2^5 = 32 subnets"
+      "They are the units used to process text",
+      "They control the computer's power supply",
+      "They connect the model to a printer",
+      "They replace the internet connection"
     ],
-    "answer": "3 borrowed bits (27 - 24), producing 2^3 = 8 subnets",
-    "category": "Subnetting & CIDR"
+    "answer": "They are the units used to process text",
+    "category": "LLMs and Tokens"
   },
   {
     "id": 36,
-    "question": "For the /27 subnets created from 192.168.10.0/24, the subnet mask is 255.255.255.224. Using block size = 256 - 224 = 32, how many total addresses and usable hosts exist in each subnet?",
+    "question": "What is a context window in an LLM?",
     "options": [
-      "32 total addresses and 30 usable hosts (32 - 2)",
-      "64 total addresses and 62 usable hosts (64 - 2)",
-      "16 total addresses and 14 usable hosts (16 - 2)",
-      "32 total addresses and 32 usable hosts"
+      "The amount of input and conversation the model can consider at one time",
+      "The size of the computer monitor",
+      "The time needed to install an app",
+      "The number of users on a Wi-Fi network"
     ],
-    "answer": "32 total addresses and 30 usable hosts (32 - 2)",
-    "category": "Subnetting & CIDR"
+    "answer": "The amount of input and conversation the model can consider at one time",
+    "category": "LLMs and Tokens"
   },
   {
     "id": 37,
-    "question": "A network administrator needs to divide 192.168.20.0/24 into /28 subnets. How many subnets are generated, and how many usable host IP addresses are available per subnet?",
+    "question": "What may happen when a prompt is too long for a model's context window?",
     "options": [
-      "16 subnets (2^4) and 14 usable hosts per subnet (2^4 - 2)",
-      "8 subnets (2^3) and 30 usable hosts per subnet (2^5 - 2)",
-      "4 subnets (2^2) and 62 usable hosts per subnet (2^6 - 2)",
-      "32 subnets (2^5) and 6 usable hosts per subnet (2^3 - 2)"
+      "Some content may need to be removed or shortened",
+      "The computer automatically gets more RAM",
+      "The model becomes a web browser",
+      "The prompt turns into an image"
     ],
-    "answer": "16 subnets (2^4) and 14 usable hosts per subnet (2^4 - 2)",
-    "category": "Subnetting & CIDR"
+    "answer": "Some content may need to be removed or shortened",
+    "category": "LLMs and Tokens"
   },
   {
     "id": 38,
-    "question": "A network student compares IP addresses with MAC addresses. What is the fundamental difference in addressing scope and format between an IP address and a MAC address?",
+    "question": "What is an LLM response generated from?",
     "options": [
-      "An IP address is a 32-bit logical address for end-to-end routing; a MAC address is a 48-bit physical hex address for local delivery",
-      "An IP address is a 48-bit physical address burned into ROM; a MAC address is a 32-bit logical address assigned by DHCP",
-      "An IP address operates only within a local collision domain; a MAC address routes across global wide area networks",
-      "An IP address is permanent and immutable; a MAC address changes dynamically at every intermediate router"
+      "Patterns learned during training and the current input",
+      "A fixed answer stored for every possible question",
+      "The computer's wallpaper",
+      "The user's keyboard layout"
     ],
-    "answer": "An IP address is a 32-bit logical address for end-to-end routing; a MAC address is a 48-bit physical hex address for local delivery",
-    "category": "Addressing & ARP"
+    "answer": "Patterns learned during training and the current input",
+    "category": "LLMs and Tokens"
   },
   {
     "id": 39,
-    "question": "PC1 (192.168.1.10) wants to send data to PC2 (192.168.1.20) on the same switch. PC1 checks its local cache and finds no entry for PC2. What ARP message does PC1 transmit first?",
+    "question": "What is a prompt in Generative AI?",
     "options": [
-      "A broadcast ARP Request to all devices asking: Who has 192.168.1.20? Tell 192.168.1.10",
-      "A unicast ARP Reply directly to PC2 containing its MAC address",
-      "An ICMP Echo Request packet addressed to the default gateway router",
-      "A DHCP Discover message requesting PC2 MAC address from the server"
+      "An instruction or input given to an AI model",
+      "A type of computer memory",
+      "A network security device",
+      "A programming error"
     ],
-    "answer": "A broadcast ARP Request to all devices asking: Who has 192.168.1.20? Tell 192.168.1.10",
-    "category": "Addressing & ARP"
+    "answer": "An instruction or input given to an AI model",
+    "category": "Prompts and Prompt Engineering"
   },
   {
     "id": 40,
-    "question": "Before demonstrating an ARP broadcast in a classroom lab, an instructor wants students to empty their operating system ARP table so that fresh resolution occurs. Which command in Windows Command Prompt clears the ARP cache?",
+    "question": "What is prompt engineering?",
     "options": [
-      "arp -d *",
-      "arp -a",
-      "ipconfig /flushdns",
-      "netstat -r"
+      "Writing and improving instructions to get useful AI responses",
+      "Building a computer processor",
+      "Installing a network cable",
+      "Designing a computer keyboard"
     ],
-    "answer": "arp -d *",
-    "category": "Addressing & ARP"
+    "answer": "Writing and improving instructions to get useful AI responses",
+    "category": "Prompts and Prompt Engineering"
   },
   {
     "id": 41,
-    "question": "A computer on subnet 192.168.1.0/24 needs to send an IP packet to a remote web server on the Internet (142.250.190.46). When the computer sends an ARP request, whose MAC address is it attempting to resolve?",
+    "question": "Which prompt is likely to give a more useful answer?",
     "options": [
-      "The MAC address of the local default gateway router",
-      "The MAC address of the destination Google web server",
-      "The MAC address of the root DNS nameserver",
-      "The broadcast MAC address FF:FF:FF:FF:FF:FF"
+      "Explain Machine Learning in five simple points for beginners",
+      "Tell me something",
+      "Do it",
+      "Answer"
     ],
-    "answer": "The MAC address of the local default gateway router",
-    "category": "Addressing & ARP"
+    "answer": "Explain Machine Learning in five simple points for beginners",
+    "category": "Prompts and Prompt Engineering"
   },
   {
     "id": 42,
-    "question": "When a smartphone connects to a home Wi-Fi network, it automatically obtains IP parameters through DHCP. What is the correct chronological 4-step sequence (DORA) of this exchange?",
+    "question": "Why should a prompt include clear details?",
     "options": [
-      "Discover (broadcast) -> Offer (unicast/broadcast) -> Request (broadcast) -> Acknowledge (unicast)",
-      "Detect -> Obtain -> Renew -> Authorize",
-      "Demand -> Offer -> Receive -> Allocate",
-      "Discover -> Request -> Offer -> Acknowledge"
+      "To help the AI understand what the user needs",
+      "To make the internet faster",
+      "To increase the computer's storage",
+      "To stop the model from processing text"
     ],
-    "answer": "Discover (broadcast) -> Offer (unicast/broadcast) -> Request (broadcast) -> Acknowledge (unicast)",
-    "category": "DHCP & IP Management"
+    "answer": "To help the AI understand what the user needs",
+    "category": "Prompts and Prompt Engineering"
   },
   {
     "id": 43,
-    "question": "A technician is troubleshooting a PC that received an incorrect IP address lease. The technician executes ipconfig /release followed by ipconfig /renew. Which transport protocol and port numbers do DHCP client and server use?",
+    "question": "What does API stand for?",
     "options": [
-      "UDP port 67 for the Server and UDP port 68 for the Client",
-      "TCP port 80 for the Server and TCP port 8080 for the Client",
-      "UDP port 53 for both Server and Client",
-      "TCP port 67 for the Server and TCP port 68 for the Client"
+      "Application Programming Interface",
+      "Automatic Program Internet",
+      "Advanced Processing Input",
+      "Application Power Installation"
     ],
-    "answer": "UDP port 67 for the Server and UDP port 68 for the Client",
-    "category": "DHCP & IP Management"
+    "answer": "Application Programming Interface",
+    "category": "APIs and AI Agents"
   },
   {
     "id": 44,
-    "question": "A workstation boots up on a corporate network where the DHCP server is offline. After broadcasting DHCP Discover messages without receiving any Offer, Windows assigns the PC the address 169.254.12.34. What feature assigned this address?",
+    "question": "What is the purpose of an API?",
     "options": [
-      "APIPA (Automatic Private IP Addressing)",
-      "Static DNS fallback resolution",
-      "Loopback diagnostic interface",
-      "Default gateway proxy allocation"
+      "To allow different software applications to communicate",
+      "To cool down a computer",
+      "To increase screen resolution",
+      "To store files on a keyboard"
     ],
-    "answer": "APIPA (Automatic Private IP Addressing)",
-    "category": "DHCP & IP Management"
+    "answer": "To allow different software applications to communicate",
+    "category": "APIs and AI Agents"
   },
   {
     "id": 45,
-    "question": "When resolving www.google.com, a client first checks its local OS cache. If the entry is missing, the request is sent to a recursive resolver, which queries Root servers, TLD servers, and Authoritative servers over which port?",
+    "question": "What is an AI agent?",
     "options": [
-      "UDP and TCP port 53",
-      "TCP port 80",
-      "TCP port 443",
-      "UDP port 67"
+      "An AI-based system that can work toward a goal and perform tasks",
+      "A computer monitor",
+      "A normal text file",
+      "A type of internet cable"
     ],
-    "answer": "UDP and TCP port 53",
-    "category": "DNS & Name Resolution"
+    "answer": "An AI-based system that can work toward a goal and perform tasks",
+    "category": "APIs and AI Agents"
   },
   {
     "id": 46,
-    "question": "A web administrator registers a new domain name and needs to configure DNS records so that mail is routed to their email server and the domain name points to an IPv6 server address. Which record types should be configured?",
+    "question": "What can an AI agent use to perform a task?",
     "options": [
-      "MX for mail routing and AAAA for IPv6 address mapping",
-      "A for mail routing and CNAME for IPv6 address mapping",
-      "TXT for mail routing and NS for IPv6 address mapping",
-      "PTR for mail routing and A for IPv6 address mapping"
+      "Tools such as APIs, search or other software",
+      "Only a computer wallpaper",
+      "Only a printer cartridge",
+      "A monitor stand"
     ],
-    "answer": "MX for mail routing and AAAA for IPv6 address mapping",
-    "category": "DNS & Name Resolution"
+    "answer": "Tools such as APIs, search or other software",
+    "category": "APIs and AI Agents"
   },
   {
     "id": 47,
-    "question": "A network support technician wants to verify which DNS mappings are currently cached in the local Windows operating system memory. Which terminal command displays these cached records?",
+    "question": "Which programming language is commonly used for AI development?",
     "options": [
-      "ipconfig /displaydns",
-      "ipconfig /flushdns",
-      "nslookup -all",
-      "netstat -dns"
+      "Python",
+      "HTML only",
+      "CSS only",
+      "SQL only"
     ],
-    "answer": "ipconfig /displaydns",
-    "category": "DNS & Name Resolution"
+    "answer": "Python",
+    "category": "Python and AI Applications"
   },
   {
     "id": 48,
-    "question": "An online gaming company evaluates transport protocols: player positional updates require fast real-time delivery where fresh data beats retransmitting late packets, while in-game store purchases require 100% reliable ordered delivery. Which protocols fit these needs?",
+    "question": "Which Python library is commonly used for working with data?",
     "options": [
-      "UDP for fast real-time game updates, and TCP for reliable transactional purchases",
-      "TCP for fast real-time game updates, and UDP for reliable transactional purchases",
-      "TCP exclusively for both requirements",
-      "UDP exclusively for both requirements"
+      "Pandas",
+      "Paint",
+      "Notepad",
+      "Calculator"
     ],
-    "answer": "UDP for fast real-time game updates, and TCP for reliable transactional purchases",
-    "category": "Transport Protocols"
+    "answer": "Pandas",
+    "category": "Python and AI Applications"
   },
   {
     "id": 49,
-    "question": "A user logs into their online bank account over HTTPS (port 443). In Wireshark, the packet payload appears scrambled under TLS encryption. What three core security pillars does TLS provide over standard cleartext HTTP (port 80)?",
+    "question": "What is an AI model API key used for?",
     "options": [
-      "Confidentiality via encryption, Authentication via digital certificates, and Integrity against tampering",
-      "Compression, Bandwidth expansion, and Unlimited packet forwarding",
-      "Static IP assignment, Automatic DNS resolution, and Hardware routing",
-      "Subnetting, NAT translation, and MAC address spoofing prevention"
+      "To identify or authorize an application when accessing an API",
+      "To increase the laptop volume",
+      "To unlock the keyboard",
+      "To change the screen size"
     ],
-    "answer": "Confidentiality via encryption, Authentication via digital certificates, and Integrity against tampering",
-    "category": "Web & Security Protocols"
+    "answer": "To identify or authorize an application when accessing an API",
+    "category": "Python and AI Applications"
   },
   {
     "id": 50,
-    "question": "A user opens a web browser and navigates to https://www.google.com on a freshly connected laptop. What is the correct chronological sequence of network protocol interactions that occur to display the webpage?",
+    "question": "Why should an API key be kept secret?",
     "options": [
-      "DHCP acquires IP -> DNS resolves domain -> ARP finds gateway MAC -> TCP handshake & TLS session setup -> HTTPS GET fetches page",
-      "HTTPS GET fetches page -> TCP handshake -> DNS resolves domain -> ARP finds gateway MAC -> DHCP acquires IP",
-      "DNS resolves domain -> DHCP acquires IP -> HTTPS GET fetches page -> TCP handshake -> ARP finds gateway MAC",
-      "ARP finds gateway MAC -> TCP handshake -> HTTPS GET fetches page -> DHCP acquires IP -> DNS resolves domain"
+      "Someone else could misuse it to access the service",
+      "It makes the computer run slowly",
+      "It is needed to open a text file",
+      "It changes the model's language"
     ],
-    "answer": "DHCP acquires IP -> DNS resolves domain -> ARP finds gateway MAC -> TCP handshake & TLS session setup -> HTTPS GET fetches page",
-    "category": "Integrated Capstone Flow"
+    "answer": "Someone else could misuse it to access the service",
+    "category": "Python and AI Applications"
   }
 ]
