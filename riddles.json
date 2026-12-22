@@ -1,602 +1,602 @@
 [
   {
     "id": 1,
-    "question": "What is Artificial Intelligence (AI)?",
+    "question": "What is Python?",
     "options": [
-      "Making machines perform tasks that normally require human intelligence",
-      "Only storing information on a computer",
-      "Creating computer hardware",
-      "Connecting computers to the internet"
+      "A programming language",
+      "A web browser",
+      "An operating system",
+      "A database"
     ],
-    "answer": "Making machines perform tasks that normally require human intelligence",
-    "category": "AI Fundamentals"
+    "answer": "A programming language",
+    "category": "Python Basics"
   },
   {
     "id": 2,
-    "question": "Which of these is an example of AI?",
+    "question": "Who created Python?",
     "options": [
-      "A voice assistant answering a question",
-      "A normal light switch",
-      "A USB cable",
-      "A printed book"
+      "Guido van Rossum",
+      "James Gosling",
+      "Dennis Ritchie",
+      "Bjarne Stroustrup"
     ],
-    "answer": "A voice assistant answering a question",
-    "category": "AI Fundamentals"
+    "answer": "Guido van Rossum",
+    "category": "Python Basics"
   },
   {
     "id": 3,
-    "question": "What is the main goal of AI?",
+    "question": "In which year was Python first released?",
     "options": [
-      "To help machines perform intelligent tasks",
-      "To make computers heavier",
-      "To replace the internet",
-      "To increase screen brightness"
+      "1991",
+      "1985",
+      "2000",
+      "2010"
     ],
-    "answer": "To help machines perform intelligent tasks",
-    "category": "AI Fundamentals"
+    "answer": "1991",
+    "category": "Python Basics"
   },
   {
     "id": 4,
-    "question": "Which technology helps a phone recognise a user's face?",
+    "question": "Which of these is a common use of Python?",
     "options": [
-      "Artificial Intelligence",
-      "A spreadsheet",
-      "A printer driver",
-      "A file manager"
+      "Machine learning",
+      "Only video editing",
+      "Only hardware repair",
+      "Only operating systems"
     ],
-    "answer": "Artificial Intelligence",
-    "category": "AI Fundamentals"
+    "answer": "Machine learning",
+    "category": "Python Basics"
   },
   {
     "id": 5,
-    "question": "What is an AI chatbot?",
+    "question": "Why is Python popular among beginners?",
     "options": [
-      "A program that can communicate with users",
-      "A computer cooling system",
-      "A type of keyboard",
-      "A network cable"
+      "It has simple and readable syntax",
+      "It requires special hardware",
+      "It uses only binary code",
+      "It cannot run programs"
     ],
-    "answer": "A program that can communicate with users",
-    "category": "AI Fundamentals"
+    "answer": "It has simple and readable syntax",
+    "category": "Python Basics"
   },
   {
     "id": 6,
-    "question": "Which of these is a common use of AI?",
+    "question": "Which statement displays text on the screen?",
     "options": [
-      "Recommending movies and music",
-      "Charging a phone battery",
-      "Printing paper",
-      "Formatting a USB drive"
+      "print()",
+      "display()",
+      "showText()",
+      "echo()"
     ],
-    "answer": "Recommending movies and music",
-    "category": "AI Fundamentals"
+    "answer": "print()",
+    "category": "Python Basics"
   },
   {
     "id": 7,
-    "question": "What does AI stand for?",
+    "question": "What is the output of print('Hello World')?",
     "options": [
-      "Artificial Intelligence",
-      "Automatic Internet",
-      "Advanced Information",
-      "Applied Interface"
+      "Hello World",
+      "print Hello World",
+      "('Hello World')",
+      "Error"
     ],
-    "answer": "Artificial Intelligence",
-    "category": "AI Fundamentals"
+    "answer": "Hello World",
+    "category": "Python Basics"
   },
   {
     "id": 8,
-    "question": "Can AI be used to understand human language?",
+    "question": "How are Python code blocks commonly identified?",
     "options": [
-      "Yes, using language-processing techniques",
-      "No, AI can only calculate numbers",
-      "Only when disconnected from computers",
-      "No, language cannot be processed by computers"
+      "Indentation",
+      "Curly brackets only",
+      "Semicolons",
+      "Line numbers"
     ],
-    "answer": "Yes, using language-processing techniques",
-    "category": "AI Fundamentals"
+    "answer": "Indentation",
+    "category": "Python Basics"
   },
   {
     "id": 9,
-    "question": "What is Machine Learning (ML)?",
+    "question": "What is a variable used for?",
     "options": [
-      "A method that allows computers to learn patterns from data",
-      "A method for repairing computers",
-      "A type of computer screen",
-      "A way to connect printers"
+      "To store a value",
+      "To print a document",
+      "To connect to Wi-Fi",
+      "To close a program"
     ],
-    "answer": "A method that allows computers to learn patterns from data",
-    "category": "Machine Learning"
+    "answer": "To store a value",
+    "category": "Variables"
   },
   {
     "id": 10,
-    "question": "Which of these is an example of Machine Learning?",
+    "question": "Which is a valid Python variable name?",
     "options": [
-      "An email system identifying spam messages",
-      "A basic calculator adding two numbers",
-      "A keyboard typing letters",
-      "A monitor displaying a picture"
+      "student_age",
+      "2student",
+      "student-age",
+      "student age"
     ],
-    "answer": "An email system identifying spam messages",
-    "category": "Machine Learning"
+    "answer": "student_age",
+    "category": "Variables"
   },
   {
     "id": 11,
-    "question": "What is data used for in Machine Learning?",
+    "question": "Which character is allowed in a Python variable name?",
     "options": [
-      "To help a model learn patterns",
-      "To increase computer weight",
-      "To replace the operating system",
-      "To switch off the computer"
+      "Underscore (_)",
+      "Hyphen (-)",
+      "Space",
+      "@"
     ],
-    "answer": "To help a model learn patterns",
-    "category": "Machine Learning"
+    "answer": "Underscore (_)",
+    "category": "Variables"
   },
   {
     "id": 12,
-    "question": "What is a machine learning model?",
+    "question": "Are Python variable names case-sensitive?",
     "options": [
-      "A system trained to find patterns and make predictions",
-      "A physical computer cabinet",
-      "A type of internet cable",
-      "A document editor"
+      "Yes",
+      "No",
+      "Only for numbers",
+      "Only on Windows"
     ],
-    "answer": "A system trained to find patterns and make predictions",
-    "category": "Machine Learning"
+    "answer": "Yes",
+    "category": "Variables"
   },
   {
     "id": 13,
-    "question": "What is supervised learning?",
+    "question": "Which variable name follows snake_case?",
     "options": [
-      "Learning from data that includes correct answers or labels",
-      "Learning without using any data",
-      "Learning only by switching computers on and off",
-      "Learning by copying computer files"
+      "total_marks",
+      "TotalMarks",
+      "total-marks",
+      "total marks"
     ],
-    "answer": "Learning from data that includes correct answers or labels",
-    "category": "Machine Learning"
+    "answer": "total_marks",
+    "category": "Variables"
   },
   {
     "id": 14,
-    "question": "What is unsupervised learning?",
+    "question": "What happens if a variable name starts with a number?",
     "options": [
-      "Finding patterns in data without given labels",
-      "Learning only from labelled answers",
-      "Writing every prediction manually",
-      "Training a computer using a keyboard"
+      "Python reports a syntax error",
+      "Python changes it into a string",
+      "Python ignores the number",
+      "Python adds an underscore"
     ],
-    "answer": "Finding patterns in data without given labels",
-    "category": "Machine Learning"
+    "answer": "Python reports a syntax error",
+    "category": "Variables"
   },
   {
     "id": 15,
-    "question": "What is a prediction in Machine Learning?",
+    "question": "Which assignment stores 25 in age?",
     "options": [
-      "An output estimated by a trained model",
-      "A computer's physical location",
-      "A saved password",
-      "A type of network cable"
+      "age = 25",
+      "25 = age",
+      "age == 25",
+      "int age = 25"
     ],
-    "answer": "An output estimated by a trained model",
-    "category": "Machine Learning"
+    "answer": "age = 25",
+    "category": "Variables"
   },
   {
     "id": 16,
-    "question": "Why is a model tested after training?",
+    "question": "Which data type stores True or False?",
     "options": [
-      "To check how well it works on data it has not learned from",
-      "To change the computer wallpaper",
-      "To delete the training data",
-      "To increase the file size"
+      "bool",
+      "str",
+      "float",
+      "complex"
     ],
-    "answer": "To check how well it works on data it has not learned from",
-    "category": "Machine Learning"
+    "answer": "bool",
+    "category": "Data Types"
   },
   {
     "id": 17,
-    "question": "What is Deep Learning?",
+    "question": "Which data type is used for whole numbers?",
     "options": [
-      "A type of Machine Learning that uses multi-layer neural networks",
-      "A method of connecting computers",
-      "A type of database",
-      "A programming editor"
+      "int",
+      "float",
+      "str",
+      "bool"
     ],
-    "answer": "A type of Machine Learning that uses multi-layer neural networks",
-    "category": "Deep Learning"
+    "answer": "int",
+    "category": "Data Types"
   },
   {
     "id": 18,
-    "question": "What is an artificial neural network inspired by?",
+    "question": "Which data type is used for decimal numbers?",
     "options": [
-      "The way connected neurons work in the human brain",
-      "The structure of a keyboard",
-      "The design of a printer",
-      "The shape of a computer mouse"
+      "float",
+      "int",
+      "bool",
+      "str"
     ],
-    "answer": "The way connected neurons work in the human brain",
-    "category": "Deep Learning"
+    "answer": "float",
+    "category": "Data Types"
   },
   {
     "id": 19,
-    "question": "What is a neuron in an artificial neural network?",
+    "question": "Which data type stores text?",
     "options": [
-      "A small processing unit that receives and passes information",
-      "A physical computer fan",
-      "A type of file",
-      "A network switch"
+      "str",
+      "int",
+      "float",
+      "bool"
     ],
-    "answer": "A small processing unit that receives and passes information",
-    "category": "Deep Learning"
+    "answer": "str",
+    "category": "Data Types"
   },
   {
     "id": 20,
-    "question": "What is a neural network layer?",
+    "question": "Which data type can represent real and imaginary parts?",
     "options": [
-      "A group of units that process information",
-      "A computer screen protector",
-      "A folder on a computer",
-      "A type of internet connection"
+      "complex",
+      "bool",
+      "str",
+      "int"
     ],
-    "answer": "A group of units that process information",
-    "category": "Deep Learning"
+    "answer": "complex",
+    "category": "Data Types"
   },
   {
     "id": 21,
-    "question": "Which task commonly uses Deep Learning?",
+    "question": "What is the data type of 45?",
     "options": [
-      "Recognising objects in images",
-      "Connecting a power cable",
-      "Changing a file name",
-      "Printing a document"
+      "int",
+      "float",
+      "str",
+      "bool"
     ],
-    "answer": "Recognising objects in images",
-    "category": "Deep Learning"
+    "answer": "int",
+    "category": "Data Types"
   },
   {
     "id": 22,
-    "question": "What is the relationship between AI, ML and Deep Learning?",
+    "question": "What is the data type of 45.5?",
     "options": [
-      "Deep Learning is part of ML, and ML is part of AI",
-      "AI is part of Deep Learning, which is part of ML",
-      "They are completely unrelated",
-      "ML and AI mean exactly the same thing"
+      "float",
+      "int",
+      "str",
+      "bool"
     ],
-    "answer": "Deep Learning is part of ML, and ML is part of AI",
-    "category": "Deep Learning"
+    "answer": "float",
+    "category": "Data Types"
   },
   {
     "id": 23,
-    "question": "What is Generative AI?",
+    "question": "What is the data type of 'Python'?",
     "options": [
-      "AI that can create new content such as text, images or audio",
-      "AI that only stores files",
-      "A tool used only to repair hardware",
-      "A system that only connects networks"
+      "str",
+      "int",
+      "float",
+      "bool"
     ],
-    "answer": "AI that can create new content such as text, images or audio",
-    "category": "Generative AI"
+    "answer": "str",
+    "category": "Data Types"
   },
   {
     "id": 24,
-    "question": "Which of these is an example of Generative AI output?",
+    "question": "What does type(10) identify?",
     "options": [
-      "A newly generated picture from a text description",
-      "A copied folder",
-      "A computer's serial number",
-      "A Wi-Fi password"
+      "Integer",
+      "String",
+      "Float",
+      "Boolean"
     ],
-    "answer": "A newly generated picture from a text description",
-    "category": "Generative AI"
+    "answer": "Integer",
+    "category": "Data Types"
   },
   {
     "id": 25,
-    "question": "Which task can a Generative AI tool perform?",
+    "question": "Which function checks the data type of a value?",
     "options": [
-      "Write a short story",
-      "Physically repair a laptop",
-      "Replace a broken screen",
-      "Connect a loose cable"
+      "type()",
+      "check()",
+      "datatype()",
+      "kind()"
     ],
-    "answer": "Write a short story",
-    "category": "Generative AI"
+    "answer": "type()",
+    "category": "Data Types"
   },
   {
     "id": 26,
-    "question": "What is ChatGPT an example of?",
+    "question": "What does type() return?",
     "options": [
-      "A Generative AI chatbot",
-      "A computer operating system",
-      "A network router",
-      "A programming language"
+      "The data type of an object",
+      "The length of a program",
+      "The value's memory address only",
+      "The user's input"
     ],
-    "answer": "A Generative AI chatbot",
-    "category": "Generative AI"
+    "answer": "The data type of an object",
+    "category": "Data Types"
   },
   {
     "id": 27,
-    "question": "Can Generative AI create images from text prompts?",
+    "question": "What is the data type of 10.5?",
     "options": [
-      "Yes",
-      "No, it can only create spreadsheets",
-      "Only after printing the text",
-      "Only without an internet connection"
+      "float",
+      "int",
+      "str",
+      "bool"
     ],
-    "answer": "Yes",
-    "category": "Generative AI"
+    "answer": "float",
+    "category": "Data Types"
   },
   {
     "id": 28,
-    "question": "What does a Generative AI model learn during training?",
+    "question": "What is the data type of 'Ram'?",
     "options": [
-      "Patterns and relationships in its training data",
-      "The user's computer password",
-      "The physical shape of a keyboard",
-      "How to increase internet speed"
+      "str",
+      "int",
+      "float",
+      "bool"
     ],
-    "answer": "Patterns and relationships in its training data",
-    "category": "Generative AI"
+    "answer": "str",
+    "category": "Data Types"
   },
   {
     "id": 29,
-    "question": "What is one limitation of Generative AI?",
+    "question": "Which function converts a value to an integer when possible?",
     "options": [
-      "It can sometimes produce incorrect information",
-      "It always gives perfectly correct answers",
-      "It cannot process any text",
-      "It only works with numbers"
+      "int()",
+      "str()",
+      "float()",
+      "bool()"
     ],
-    "answer": "It can sometimes produce incorrect information",
-    "category": "Generative AI"
+    "answer": "int()",
+    "category": "Type Conversion"
   },
   {
     "id": 30,
-    "question": "Which of these is a responsible way to use Generative AI?",
+    "question": "Which function converts a number to a string?",
     "options": [
-      "Check important answers before relying on them",
-      "Share private passwords with it",
-      "Assume every answer is always correct",
-      "Use generated information without checking it"
+      "str()",
+      "int()",
+      "float()",
+      "type()"
     ],
-    "answer": "Check important answers before relying on them",
-    "category": "Generative AI"
+    "answer": "str()",
+    "category": "Type Conversion"
   },
   {
     "id": 31,
-    "question": "What does LLM stand for?",
+    "question": "Which function converts a suitable value to a decimal number?",
     "options": [
-      "Large Language Model",
-      "Long Learning Machine",
-      "Logical Language Method",
-      "Large Link Manager"
+      "float()",
+      "str()",
+      "int()",
+      "type()"
     ],
-    "answer": "Large Language Model",
-    "category": "LLMs and Tokens"
+    "answer": "float()",
+    "category": "Type Conversion"
   },
   {
     "id": 32,
-    "question": "What is an LLM mainly designed to work with?",
+    "question": "What is type conversion?",
     "options": [
-      "Human language and text",
-      "Electrical wiring",
-      "Computer screens",
-      "Printer cartridges"
+      "Changing a value from one data type to another",
+      "Deleting a variable",
+      "Printing a value twice",
+      "Renaming a file"
     ],
-    "answer": "Human language and text",
-    "category": "LLMs and Tokens"
+    "answer": "Changing a value from one data type to another",
+    "category": "Type Conversion"
   },
   {
     "id": 33,
-    "question": "What is a token in an AI language model?",
+    "question": "Which conversion is valid?",
     "options": [
-      "A small piece of text processed by the model",
-      "A computer password",
-      "A type of processor",
-      "A network address"
+      "int('25')",
+      "int('twenty-five')",
+      "float('hello')",
+      "int('2.5.0')"
     ],
-    "answer": "A small piece of text processed by the model",
-    "category": "LLMs and Tokens"
+    "answer": "int('25')",
+    "category": "Type Conversion"
   },
   {
     "id": 34,
-    "question": "Can a token represent a whole word or part of a word?",
+    "question": "What happens when int('hello') is executed?",
     "options": [
-      "Yes",
-      "No, every token must be one full word",
-      "Only a number",
-      "Only a punctuation mark"
+      "A ValueError occurs",
+      "It returns 0",
+      "It returns 1",
+      "It becomes Boolean"
     ],
-    "answer": "Yes",
-    "category": "LLMs and Tokens"
+    "answer": "A ValueError occurs",
+    "category": "Type Conversion"
   },
   {
     "id": 35,
-    "question": "Why are tokens important in an LLM?",
+    "question": "Which statement converts the string '45' to an integer?",
     "options": [
-      "They are the units used to process text",
-      "They control the computer's power supply",
-      "They connect the model to a printer",
-      "They replace the internet connection"
+      "age = int('45')",
+      "age = integer('45')",
+      "age = '45'.int()",
+      "age = convert('45')"
     ],
-    "answer": "They are the units used to process text",
-    "category": "LLMs and Tokens"
+    "answer": "age = int('45')",
+    "category": "Type Conversion"
   },
   {
     "id": 36,
-    "question": "What is a context window in an LLM?",
+    "question": "What is a program?",
     "options": [
-      "The amount of input and conversation the model can consider at one time",
-      "The size of the computer monitor",
-      "The time needed to install an app",
-      "The number of users on a Wi-Fi network"
+      "A set of instructions for a computer",
+      "A computer monitor",
+      "A type of keyboard",
+      "A network cable"
     ],
-    "answer": "The amount of input and conversation the model can consider at one time",
-    "category": "LLMs and Tokens"
+    "answer": "A set of instructions for a computer",
+    "category": "Programs and Execution"
   },
   {
     "id": 37,
-    "question": "What may happen when a prompt is too long for a model's context window?",
+    "question": "What does sequential execution mean?",
     "options": [
-      "Some content may need to be removed or shortened",
-      "The computer automatically gets more RAM",
-      "The model becomes a web browser",
-      "The prompt turns into an image"
+      "Instructions run one after another",
+      "All instructions are skipped",
+      "Instructions run in reverse",
+      "The program runs without instructions"
     ],
-    "answer": "Some content may need to be removed or shortened",
-    "category": "LLMs and Tokens"
+    "answer": "Instructions run one after another",
+    "category": "Programs and Execution"
   },
   {
     "id": 38,
-    "question": "What is an LLM response generated from?",
+    "question": "What is a conditional statement used for?",
     "options": [
-      "Patterns learned during training and the current input",
-      "A fixed answer stored for every possible question",
-      "The computer's wallpaper",
-      "The user's keyboard layout"
+      "To make a decision based on a condition",
+      "To rename a variable",
+      "To install Python",
+      "To print every line twice"
     ],
-    "answer": "Patterns learned during training and the current input",
-    "category": "LLMs and Tokens"
+    "answer": "To make a decision based on a condition",
+    "category": "Conditional Statements"
   },
   {
     "id": 39,
-    "question": "What is a prompt in Generative AI?",
+    "question": "Which keyword starts a condition in Python?",
     "options": [
-      "An instruction or input given to an AI model",
-      "A type of computer memory",
-      "A network security device",
-      "A programming error"
+      "if",
+      "when",
+      "check",
+      "case"
     ],
-    "answer": "An instruction or input given to an AI model",
-    "category": "Prompts and Prompt Engineering"
+    "answer": "if",
+    "category": "Conditional Statements"
   },
   {
     "id": 40,
-    "question": "What is prompt engineering?",
+    "question": "Which keyword provides an alternative when an if condition is false?",
     "options": [
-      "Writing and improving instructions to get useful AI responses",
-      "Building a computer processor",
-      "Installing a network cable",
-      "Designing a computer keyboard"
+      "else",
+      "then",
+      "otherwise",
+      "next"
     ],
-    "answer": "Writing and improving instructions to get useful AI responses",
-    "category": "Prompts and Prompt Engineering"
+    "answer": "else",
+    "category": "Conditional Statements"
   },
   {
     "id": 41,
-    "question": "Which prompt is likely to give a more useful answer?",
+    "question": "Which keyword checks another condition after an if statement?",
     "options": [
-      "Explain Machine Learning in five simple points for beginners",
-      "Tell me something",
-      "Do it",
-      "Answer"
+      "elif",
+      "loop",
+      "repeat",
+      "switch"
     ],
-    "answer": "Explain Machine Learning in five simple points for beginners",
-    "category": "Prompts and Prompt Engineering"
+    "answer": "elif",
+    "category": "Conditional Statements"
   },
   {
     "id": 42,
-    "question": "Why should a prompt include clear details?",
+    "question": "What is the output? x = 5; if x > 3: print('Yes')",
     "options": [
-      "To help the AI understand what the user needs",
-      "To make the internet faster",
-      "To increase the computer's storage",
-      "To stop the model from processing text"
+      "Yes",
+      "No",
+      "5",
+      "Syntax Error"
     ],
-    "answer": "To help the AI understand what the user needs",
-    "category": "Prompts and Prompt Engineering"
+    "answer": "Yes",
+    "category": "Conditional Statements"
   },
   {
     "id": 43,
-    "question": "What does API stand for?",
+    "question": "What does the == operator check?",
     "options": [
-      "Application Programming Interface",
-      "Automatic Program Internet",
-      "Advanced Processing Input",
-      "Application Power Installation"
+      "Whether two values are equal",
+      "Whether one value is assigned to another",
+      "Whether two values are added",
+      "Whether a value is negative"
     ],
-    "answer": "Application Programming Interface",
-    "category": "APIs and AI Agents"
+    "answer": "Whether two values are equal",
+    "category": "Operators and Conditions"
   },
   {
     "id": 44,
-    "question": "What is the purpose of an API?",
+    "question": "Which operator means not equal to?",
     "options": [
-      "To allow different software applications to communicate",
-      "To cool down a computer",
-      "To increase screen resolution",
-      "To store files on a keyboard"
+      "!=",
+      "==",
+      "=",
+      ">="
     ],
-    "answer": "To allow different software applications to communicate",
-    "category": "APIs and AI Agents"
+    "answer": "!=",
+    "category": "Operators and Conditions"
   },
   {
     "id": 45,
-    "question": "What is an AI agent?",
+    "question": "Which operator means greater than?",
     "options": [
-      "An AI-based system that can work toward a goal and perform tasks",
-      "A computer monitor",
-      "A normal text file",
-      "A type of internet cable"
+      ">",
+      "<",
+      "==",
+      "!="
     ],
-    "answer": "An AI-based system that can work toward a goal and perform tasks",
-    "category": "APIs and AI Agents"
+    "answer": ">",
+    "category": "Operators and Conditions"
   },
   {
     "id": 46,
-    "question": "What can an AI agent use to perform a task?",
+    "question": "What is the result of 10 > 5?",
     "options": [
-      "Tools such as APIs, search or other software",
-      "Only a computer wallpaper",
-      "Only a printer cartridge",
-      "A monitor stand"
+      "True",
+      "False",
+      "10",
+      "5"
     ],
-    "answer": "Tools such as APIs, search or other software",
-    "category": "APIs and AI Agents"
+    "answer": "True",
+    "category": "Operators and Conditions"
   },
   {
     "id": 47,
-    "question": "Which programming language is commonly used for AI development?",
+    "question": "Which operator is used for logical AND?",
     "options": [
-      "Python",
-      "HTML only",
-      "CSS only",
-      "SQL only"
+      "and",
+      "or",
+      "not",
+      "&&"
     ],
-    "answer": "Python",
-    "category": "Python and AI Applications"
+    "answer": "and",
+    "category": "Operators and Conditions"
   },
   {
     "id": 48,
-    "question": "Which Python library is commonly used for working with data?",
+    "question": "Which operator is used for logical OR?",
     "options": [
-      "Pandas",
-      "Paint",
-      "Notepad",
-      "Calculator"
+      "or",
+      "and",
+      "not",
+      "||"
     ],
-    "answer": "Pandas",
-    "category": "Python and AI Applications"
+    "answer": "or",
+    "category": "Operators and Conditions"
   },
   {
     "id": 49,
-    "question": "What is an AI model API key used for?",
+    "question": "What does the not operator do?",
     "options": [
-      "To identify or authorize an application when accessing an API",
-      "To increase the laptop volume",
-      "To unlock the keyboard",
-      "To change the screen size"
+      "Reverses a Boolean value",
+      "Adds two numbers",
+      "Joins two strings",
+      "Converts a value to an integer"
     ],
-    "answer": "To identify or authorize an application when accessing an API",
-    "category": "Python and AI Applications"
+    "answer": "Reverses a Boolean value",
+    "category": "Operators and Conditions"
   },
   {
     "id": 50,
-    "question": "Why should an API key be kept secret?",
+    "question": "Why is indentation important after an if statement?",
     "options": [
-      "Someone else could misuse it to access the service",
-      "It makes the computer run slowly",
-      "It is needed to open a text file",
-      "It changes the model's language"
+      "It identifies statements inside the condition's block",
+      "It converts text to a number",
+      "It ends the program",
+      "It creates a new variable"
     ],
-    "answer": "Someone else could misuse it to access the service",
-    "category": "Python and AI Applications"
+    "answer": "It identifies statements inside the condition's block",
+    "category": "Conditional Statements"
   }
 ]
