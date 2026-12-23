@@ -1,608 +1,602 @@
-{
-  "title": "Day 10 - Introduction to Agentic AI",
-  "source": "DAY 10 IOFT.pdf",
-  "total_questions": 50,
-  "question_type": "multiple_choice",
-  "questions": [
-    {
-      "id": 1,
-      "question": "What is Agentic AI?",
-      "options": {
-        "A": "AI that observes, decides, and acts to achieve a goal",
-        "B": "AI that only stores data",
-        "C": "A programming language",
-        "D": "A computer part"
-      },
-      "correct_answer": "A",
-      "category": "Introduction"
-    },
-    {
-      "id": 2,
-      "question": "What is the key idea of Agentic AI?",
-      "options": {
-        "A": "AI that acts, not just answers",
-        "B": "AI that only displays images",
-        "C": "AI that never uses input",
-        "D": "AI that only stores files"
-      },
-      "correct_answer": "A",
-      "category": "Introduction"
-    },
-    {
-      "id": 3,
-      "question": "Traditional AI mainly responds to:",
-      "options": {
-        "A": "A single input",
-        "B": "Many independent goals",
-        "C": "Physical movement",
-        "D": "Every task without input"
-      },
-      "correct_answer": "A",
-      "category": "Introduction"
-    },
-    {
-      "id": 4,
-      "question": "Agentic AI is generally:",
-      "options": {
-        "A": "Goal-driven and self-directed",
-        "B": "Only reactive",
-        "C": "A static database",
-        "D": "A hardware device"
-      },
-      "correct_answer": "A",
-      "category": "Introduction"
-    },
-    {
-      "id": 5,
-      "question": "What is an AI agent?",
-      "options": {
-        "A": "A system that observes, decides, and acts",
-        "B": "A monitor",
-        "C": "A fixed FAQ page",
-        "D": "A keyboard"
-      },
-      "correct_answer": "A",
-      "category": "AI Agents"
-    },
-    {
-      "id": 6,
-      "question": "What is the first stage in the agent cycle?",
-      "options": {
-        "A": "Observe",
-        "B": "Act",
-        "C": "Decide",
-        "D": "Report"
-      },
-      "correct_answer": "A",
-      "category": "AI Agents"
-    },
-    {
-      "id": 7,
-      "question": "What happens during observation?",
-      "options": {
-        "A": "The agent reads input from the user or environment",
-        "B": "It executes the final task",
-        "C": "It deletes the goal",
-        "D": "It shuts down"
-      },
-      "correct_answer": "A",
-      "category": "AI Agents"
-    },
-    {
-      "id": 8,
-      "question": "What happens during the decide stage?",
-      "options": {
-        "A": "The agent selects an action using reasoning or logic",
-        "B": "It prints a report only",
-        "C": "It ignores the input",
-        "D": "It stops permanently"
-      },
-      "correct_answer": "A",
-      "category": "AI Agents"
-    },
-    {
-      "id": 9,
-      "question": "What happens during the act stage?",
-      "options": {
-        "A": "The agent executes tasks to achieve the goal",
-        "B": "It only reads input",
-        "C": "It chooses a username",
-        "D": "It waits without acting"
-      },
-      "correct_answer": "A",
-      "category": "AI Agents"
-    },
-    {
-      "id": 10,
-      "question": "Goal-oriented means:",
-      "options": {
-        "A": "Working toward a defined objective",
-        "B": "Working without a purpose",
-        "C": "Repeating random actions",
-        "D": "Avoiding all tasks"
-      },
-      "correct_answer": "A",
-      "category": "AI Agents"
-    },
-    {
-      "id": 11,
-      "question": "Adaptable means:",
-      "options": {
-        "A": "Adjusting plans based on new information",
-        "B": "Never changing a plan",
-        "C": "Only using one step",
-        "D": "Ignoring feedback"
-      },
-      "correct_answer": "A",
-      "category": "AI Agents"
-    },
-    {
-      "id": 12,
-      "question": "Autonomous means:",
-      "options": {
-        "A": "Acting with little or no human intervention",
-        "B": "Needing instructions for every tiny action",
-        "C": "Never making decisions",
-        "D": "Only showing text"
-      },
-      "correct_answer": "A",
-      "category": "AI Agents"
-    },
-    {
-      "id": 13,
-      "question": "Multi-step means:",
-      "options": {
-        "A": "Breaking complex tasks into smaller steps",
-        "B": "Doing one action only",
-        "C": "Repeating one question",
-        "D": "Avoiding planning"
-      },
-      "correct_answer": "A",
-      "category": "AI Agents"
-    },
-    {
-      "id": 14,
-      "question": "Which is an AI agent example in the PDF?",
-      "options": {
-        "A": "AI travel planner",
-        "B": "Keyboard",
-        "C": "Monitor",
-        "D": "Calculator"
-      },
-      "correct_answer": "A",
-      "category": "AI Agents"
-    },
-    {
-      "id": 15,
-      "question": "The primary role of a chatbot is to:",
-      "options": {
-        "A": "Answer user queries",
-        "B": "Take actions to achieve goals",
-        "C": "Drive a car",
-        "D": "Manage a supply chain"
-      },
-      "correct_answer": "A",
-      "category": "Agents vs Chatbots"
-    },
-    {
-      "id": 16,
-      "question": "The primary role of an AI agent is to:",
-      "options": {
-        "A": "Take actions to achieve goals",
-        "B": "Only answer FAQs",
-        "C": "Display a welcome message",
-        "D": "Show the time"
-      },
-      "correct_answer": "A",
-      "category": "Agents vs Chatbots"
-    },
-    {
-      "id": 17,
-      "question": "A chatbot is mostly:",
-      "options": {
-        "A": "Reactive",
-        "B": "Proactive and goal-driven",
-        "C": "Fully autonomous",
-        "D": "Always multi-agent"
-      },
-      "correct_answer": "A",
-      "category": "Agents vs Chatbots"
-    },
-    {
-      "id": 18,
-      "question": "An AI agent can maintain:",
-      "options": {
-        "A": "Context over steps",
-        "B": "Only screen brightness",
-        "C": "No information",
-        "D": "Only a fixed FAQ list"
-      },
-      "correct_answer": "A",
-      "category": "Agents vs Chatbots"
-    },
-    {
-      "id": 19,
-      "question": "A basic chatbot commonly uses:",
-      "options": {
-        "A": "Single-step question and answer",
-        "B": "Multi-step planning and execution",
-        "C": "Independent workflow execution",
-        "D": "Continuous road control"
-      },
-      "correct_answer": "A",
-      "category": "Agents vs Chatbots"
-    },
-    {
-      "id": 20,
-      "question": "Which is a chatbot example from the PDF?",
-      "options": {
-        "A": "Customer FAQ bot",
-        "B": "AI travel planner",
-        "C": "Coding agent",
-        "D": "Research assistant"
-      },
-      "correct_answer": "A",
-      "category": "Agents vs Chatbots"
-    },
-    {
-      "id": 21,
-      "question": "Autonomy in AI is the ability to:",
-      "options": {
-        "A": "Make decisions and complete tasks independently",
-        "B": "Display colourful screens",
-        "C": "Store files only",
-        "D": "Connect a mouse"
-      },
-      "correct_answer": "A",
-      "category": "Autonomous Systems"
-    },
-    {
-      "id": 22,
-      "question": "Autonomous systems do not need:",
-      "options": {
-        "A": "Continuous human guidance",
-        "B": "A goal",
-        "C": "Input from the environment",
-        "D": "A task"
-      },
-      "correct_answer": "A",
-      "category": "Autonomous Systems"
-    },
-    {
-      "id": 23,
-      "question": "A self-driving car continuously observes:",
-      "options": {
-        "A": "The road",
-        "B": "A shopping list",
-        "C": "A music playlist",
-        "D": "A classroom timetable"
-      },
-      "correct_answer": "A",
-      "category": "Autonomous Systems"
-    },
-    {
-      "id": 24,
-      "question": "An AI support workflow can:",
-      "options": {
-        "A": "Handle complaints, escalate issues, and update databases",
-        "B": "Only play music",
-        "C": "Only print documents",
-        "D": "Only draw pictures"
-      },
-      "correct_answer": "A",
-      "category": "Autonomous Systems"
-    },
-    {
-      "id": 25,
-      "question": "An AI research assistant may:",
-      "options": {
-        "A": "Search the web, read papers, summarize findings, and compile reports",
-        "B": "Repair engines physically",
-        "C": "Only answer one FAQ",
-        "D": "Control classroom lights only"
-      },
-      "correct_answer": "A",
-      "category": "Autonomous Systems"
-    },
-    {
-      "id": 26,
-      "question": "Autonomous AI systems combine:",
-      "options": {
-        "A": "Perception, planning, and action",
-        "B": "Typing, printing, and scanning",
-        "C": "Gaming, drawing, and music",
-        "D": "Charging, cooling, and storage"
-      },
-      "correct_answer": "A",
-      "category": "Autonomous Systems"
-    },
-    {
-      "id": 27,
-      "question": "Task decomposition means:",
-      "options": {
-        "A": "Breaking a big task into smaller manageable steps",
-        "B": "Combining all tasks into one",
-        "C": "Removing the goal",
-        "D": "Repeating the same action"
-      },
-      "correct_answer": "A",
-      "category": "Multi-step Thinking"
-    },
-    {
-      "id": 28,
-      "question": "Planning means:",
-      "options": {
-        "A": "Deciding the order and method for each step",
-        "B": "Skipping all steps",
-        "C": "Only displaying the result",
-        "D": "Deleting previous results"
-      },
-      "correct_answer": "A",
-      "category": "Multi-step Thinking"
-    },
-    {
-      "id": 29,
-      "question": "Execution means:",
-      "options": {
-        "A": "Carrying out each step using the right tool or skill",
-        "B": "Stopping before starting",
-        "C": "Only reviewing the goal",
-        "D": "Changing the task name"
-      },
-      "correct_answer": "A",
-      "category": "Multi-step Thinking"
-    },
-    {
-      "id": 30,
-      "question": "A feedback loop means:",
-      "options": {
-        "A": "Reviewing results and adjusting the plan if needed",
-        "B": "Ignoring the output",
-        "C": "Repeating without checking",
-        "D": "Removing all steps"
-      },
-      "correct_answer": "A",
-      "category": "Multi-step Thinking"
-    },
-    {
-      "id": 31,
-      "question": "The trip planner example's user goal is:",
-      "options": {
-        "A": "Plan my Goa trip",
-        "B": "Build a website",
-        "C": "Write a research paper",
-        "D": "Buy a computer"
-      },
-      "correct_answer": "A",
-      "category": "Multi-step Thinking"
-    },
-    {
-      "id": 32,
-      "question": "After searching for flights, the trip planner:",
-      "options": {
-        "A": "Compares hotels",
-        "B": "Deletes the itinerary",
-        "C": "Writes code",
-        "D": "Books a classroom"
-      },
-      "correct_answer": "A",
-      "category": "Multi-step Thinking"
-    },
-    {
-      "id": 33,
-      "question": "The trip planner generates a total:",
-      "options": {
-        "A": "Trip budget",
-        "B": "Password",
-        "C": "Game score",
-        "D": "Database server"
-      },
-      "correct_answer": "A",
-      "category": "Multi-step Thinking"
-    },
-    {
-      "id": 34,
-      "question": "Which is a healthcare application?",
-      "options": {
-        "A": "Assisting with patient diagnosis and appointment scheduling",
-        "B": "Designing games only",
-        "C": "Managing traffic lights only",
-        "D": "Creating playlists"
-      },
-      "correct_answer": "A",
-      "category": "Applications"
-    },
-    {
-      "id": 35,
-      "question": "Which business tasks can Agentic AI automate?",
-      "options": {
-        "A": "Workflows, reports, and email management",
-        "B": "Office decoration",
-        "C": "Photo printing",
-        "D": "Hardware assembly only"
-      },
-      "correct_answer": "A",
-      "category": "Applications"
-    },
-    {
-      "id": 36,
-      "question": "Which coding example is named in the PDF?",
-      "options": {
-        "A": "GitHub Copilot",
-        "B": "Calculator",
-        "C": "Web browser",
-        "D": "Spreadsheet"
-      },
-      "correct_answer": "A",
-      "category": "Applications"
-    },
-    {
-      "id": 37,
-      "question": "Siri and Alexa can help manage:",
-      "options": {
-        "A": "Tasks and schedules",
-        "B": "Only computer hardware",
-        "C": "Only medical operations",
-        "D": "Only cyberattacks"
-      },
-      "correct_answer": "A",
-      "category": "Applications"
-    },
-    {
-      "id": 38,
-      "question": "In cybersecurity, Agentic AI may:",
-      "options": {
-        "A": "Detect threats, block attacks, and monitor systems",
-        "B": "Compare hotel prices",
-        "C": "Plan holidays",
-        "D": "Build an itinerary"
-      },
-      "correct_answer": "A",
-      "category": "Applications"
-    },
-    {
-      "id": 39,
-      "question": "Which is a benefit of Agentic AI?",
-      "options": {
-        "A": "Faster automation",
-        "B": "Guaranteed perfect decisions",
-        "C": "No security needs",
-        "D": "No possibility of failure"
-      },
-      "correct_answer": "A",
-      "category": "Benefits"
-    },
-    {
-      "id": 40,
-      "question": "AI can improve productivity by:",
-      "options": {
-        "A": "Handling repetitive work so people can focus on creativity",
-        "B": "Preventing creative work",
-        "C": "Removing every human role",
-        "D": "Refusing tasks"
-      },
-      "correct_answer": "A",
-      "category": "Benefits"
-    },
-    {
-      "id": 41,
-      "question": "24/7 availability means:",
-      "options": {
-        "A": "Operating continuously without breaks",
-        "B": "Working for 24 minutes",
-        "C": "Working only during class",
-        "D": "Taking hourly breaks"
-      },
-      "correct_answer": "A",
-      "category": "Benefits"
-    },
-    {
-      "id": 42,
-      "question": "Scalability means:",
-      "options": {
-        "A": "Handling many tasks simultaneously",
-        "B": "Doing only one task ever",
-        "C": "Reducing users to zero",
-        "D": "Making a computer larger"
-      },
-      "correct_answer": "A",
-      "category": "Benefits"
-    },
-    {
-      "id": 43,
-      "question": "Which is an ethical challenge?",
-      "options": {
-        "A": "AI may make biased or unfair decisions",
-        "B": "AI always works without errors",
-        "C": "AI never uses data",
-        "D": "AI cannot affect people"
-      },
-      "correct_answer": "A",
-      "category": "Challenges"
-    },
-    {
-      "id": 44,
-      "question": "A reliability challenge is that:",
-      "options": {
-        "A": "Agents can fail or behave unexpectedly",
-        "B": "Agents always produce perfect results",
-        "C": "Agents never need testing",
-        "D": "Agents cannot perform tasks"
-      },
-      "correct_answer": "A",
-      "category": "Challenges"
-    },
-    {
-      "id": 45,
-      "question": "Why is data privacy a challenge?",
-      "options": {
-        "A": "Agents may need large amounts of data, creating security risks",
-        "B": "They never use information",
-        "C": "They only use weather data",
-        "D": "They cannot store context"
-      },
-      "correct_answer": "A",
-      "category": "Challenges"
-    },
-    {
-      "id": 46,
-      "question": "Why is human supervision important?",
-      "options": {
-        "A": "Critical tasks may require oversight",
-        "B": "AI never makes mistakes",
-        "C": "Humans cannot understand AI",
-        "D": "Agents should control every decision"
-      },
-      "correct_answer": "A",
-      "category": "Challenges"
-    },
-    {
-      "id": 47,
-      "question": "Which career is listed in the PDF?",
-      "options": {
-        "A": "AI Agent Developer",
-        "B": "Car mechanic only",
-        "C": "Cable installer only",
-        "D": "Printer operator"
-      },
-      "correct_answer": "A",
-      "category": "Future and Careers"
-    },
-    {
-      "id": 48,
-      "question": "Multi-agent collaboration means:",
-      "options": {
-        "A": "Multiple AI agents working together to solve complex problems",
-        "B": "One chatbot repeating a reply",
-        "C": "Users sharing a keyboard",
-        "D": "A computer without software"
-      },
-      "correct_answer": "A",
-      "category": "Future and Careers"
-    },
-    {
-      "id": 49,
-      "question": "Which task appears in the PDF homework?",
-      "options": {
-        "A": "Design an AI agent and describe its goal, steps, and tools",
-        "B": "Build a physical robot in one hour",
-        "C": "Memorize every programming language",
-        "D": "Write a social post"
-      },
-      "correct_answer": "A",
-      "category": "Activity and Homework"
-    },
-    {
-      "id": 50,
-      "question": "Which statement summarizes Agentic AI?",
-      "options": {
-        "A": "It can observe, decide, and act toward a goal",
-        "B": "It only answers and cannot act",
-        "C": "It is the same as a FAQ bot",
-        "D": "It does not need planning"
-      },
-      "correct_answer": "A",
-      "category": "Key Takeaways"
-    }
-  ]
-}
+[
+  {
+    "id": 1,
+    "question": "What is Agentic AI?",
+    "options": [
+      "AI that observes, decides, and acts to achieve a goal",
+      "AI that only stores data",
+      "A programming language",
+      "A computer part"
+    ],
+    "answer": "AI that observes, decides, and acts to achieve a goal",
+    "category": "Introduction to Agentic AI"
+  },
+  {
+    "id": 2,
+    "question": "What is the key idea of Agentic AI?",
+    "options": [
+      "AI that acts, not just answers",
+      "AI that only displays images",
+      "AI that never uses input",
+      "AI that only stores files"
+    ],
+    "answer": "AI that acts, not just answers",
+    "category": "Introduction to Agentic AI"
+  },
+  {
+    "id": 3,
+    "question": "Traditional AI mainly responds to:",
+    "options": [
+      "A single input",
+      "Many independent goals",
+      "Physical movement",
+      "Every task without input"
+    ],
+    "answer": "A single input",
+    "category": "Introduction to Agentic AI"
+  },
+  {
+    "id": 4,
+    "question": "Agentic AI is generally:",
+    "options": [
+      "Goal-driven and self-directed",
+      "Only reactive",
+      "A static database",
+      "A hardware device"
+    ],
+    "answer": "Goal-driven and self-directed",
+    "category": "Introduction to Agentic AI"
+  },
+  {
+    "id": 5,
+    "question": "What is an AI agent?",
+    "options": [
+      "A system that observes, decides, and acts",
+      "A monitor",
+      "A fixed FAQ page",
+      "A keyboard"
+    ],
+    "answer": "A system that observes, decides, and acts",
+    "category": "AI Agents"
+  },
+  {
+    "id": 6,
+    "question": "What is the first stage in the agent cycle?",
+    "options": [
+      "Observe",
+      "Act",
+      "Decide",
+      "Report"
+    ],
+    "answer": "Observe",
+    "category": "AI Agents"
+  },
+  {
+    "id": 7,
+    "question": "What happens during observation?",
+    "options": [
+      "The agent reads input from the user or environment",
+      "It executes the final task",
+      "It deletes the goal",
+      "It shuts down"
+    ],
+    "answer": "The agent reads input from the user or environment",
+    "category": "AI Agents"
+  },
+  {
+    "id": 8,
+    "question": "What happens during the decide stage?",
+    "options": [
+      "The agent selects an action using reasoning or logic",
+      "It prints a report only",
+      "It ignores the input",
+      "It stops permanently"
+    ],
+    "answer": "The agent selects an action using reasoning or logic",
+    "category": "AI Agents"
+  },
+  {
+    "id": 9,
+    "question": "What happens during the act stage?",
+    "options": [
+      "The agent executes tasks to achieve the goal",
+      "It only reads input",
+      "It chooses a username",
+      "It waits without acting"
+    ],
+    "answer": "The agent executes tasks to achieve the goal",
+    "category": "AI Agents"
+  },
+  {
+    "id": 10,
+    "question": "Goal-oriented means:",
+    "options": [
+      "Working toward a defined objective",
+      "Working without a purpose",
+      "Repeating random actions",
+      "Avoiding all tasks"
+    ],
+    "answer": "Working toward a defined objective",
+    "category": "AI Agents"
+  },
+  {
+    "id": 11,
+    "question": "Adaptable means:",
+    "options": [
+      "Adjusting plans based on new information",
+      "Never changing a plan",
+      "Only using one step",
+      "Ignoring feedback"
+    ],
+    "answer": "Adjusting plans based on new information",
+    "category": "AI Agents"
+  },
+  {
+    "id": 12,
+    "question": "Autonomous means:",
+    "options": [
+      "Acting with little or no human intervention",
+      "Needing instructions for every tiny action",
+      "Never making decisions",
+      "Only showing text"
+    ],
+    "answer": "Acting with little or no human intervention",
+    "category": "AI Agents"
+  },
+  {
+    "id": 13,
+    "question": "Multi-step means:",
+    "options": [
+      "Breaking complex tasks into smaller steps",
+      "Doing one action only",
+      "Repeating one question",
+      "Avoiding planning"
+    ],
+    "answer": "Breaking complex tasks into smaller steps",
+    "category": "AI Agents"
+  },
+  {
+    "id": 14,
+    "question": "Which is an AI agent example in the PDF?",
+    "options": [
+      "AI travel planner",
+      "Keyboard",
+      "Monitor",
+      "Calculator"
+    ],
+    "answer": "AI travel planner",
+    "category": "AI Agents"
+  },
+  {
+    "id": 15,
+    "question": "The primary role of a chatbot is to:",
+    "options": [
+      "Answer user queries",
+      "Take actions to achieve goals",
+      "Drive a car",
+      "Manage a supply chain"
+    ],
+    "answer": "Answer user queries",
+    "category": "AI Agents vs Chatbots"
+  },
+  {
+    "id": 16,
+    "question": "The primary role of an AI agent is to:",
+    "options": [
+      "Take actions to achieve goals",
+      "Only answer FAQs",
+      "Display a welcome message",
+      "Show the time"
+    ],
+    "answer": "Take actions to achieve goals",
+    "category": "AI Agents vs Chatbots"
+  },
+  {
+    "id": 17,
+    "question": "A chatbot is mostly:",
+    "options": [
+      "Reactive",
+      "Proactive and goal-driven",
+      "Fully autonomous",
+      "Always multi-agent"
+    ],
+    "answer": "Reactive",
+    "category": "AI Agents vs Chatbots"
+  },
+  {
+    "id": 18,
+    "question": "An AI agent can maintain:",
+    "options": [
+      "Context over steps",
+      "Only screen brightness",
+      "No information",
+      "Only a fixed FAQ list"
+    ],
+    "answer": "Context over steps",
+    "category": "AI Agents vs Chatbots"
+  },
+  {
+    "id": 19,
+    "question": "A basic chatbot commonly uses:",
+    "options": [
+      "Single-step question and answer",
+      "Multi-step planning and execution",
+      "Independent workflow execution",
+      "Continuous road control"
+    ],
+    "answer": "Single-step question and answer",
+    "category": "AI Agents vs Chatbots"
+  },
+  {
+    "id": 20,
+    "question": "Which is a chatbot example from the PDF?",
+    "options": [
+      "Customer FAQ bot",
+      "AI travel planner",
+      "Coding agent",
+      "Research assistant"
+    ],
+    "answer": "Customer FAQ bot",
+    "category": "AI Agents vs Chatbots"
+  },
+  {
+    "id": 21,
+    "question": "Autonomy in AI is the ability to:",
+    "options": [
+      "Make decisions and complete tasks independently",
+      "Display colourful screens",
+      "Store files only",
+      "Connect a mouse"
+    ],
+    "answer": "Make decisions and complete tasks independently",
+    "category": "Autonomous AI Systems"
+  },
+  {
+    "id": 22,
+    "question": "Autonomous systems do not need:",
+    "options": [
+      "Continuous human guidance",
+      "A goal",
+      "Input from the environment",
+      "A task"
+    ],
+    "answer": "Continuous human guidance",
+    "category": "Autonomous AI Systems"
+  },
+  {
+    "id": 23,
+    "question": "A self-driving car continuously observes:",
+    "options": [
+      "The road",
+      "A shopping list",
+      "A music playlist",
+      "A classroom timetable"
+    ],
+    "answer": "The road",
+    "category": "Autonomous AI Systems"
+  },
+  {
+    "id": 24,
+    "question": "An AI support workflow can:",
+    "options": [
+      "Handle complaints, escalate issues, and update databases",
+      "Only play music",
+      "Only print documents",
+      "Only draw pictures"
+    ],
+    "answer": "Handle complaints, escalate issues, and update databases",
+    "category": "Autonomous AI Systems"
+  },
+  {
+    "id": 25,
+    "question": "An AI research assistant may:",
+    "options": [
+      "Search the web, read papers, summarize findings, and compile reports",
+      "Repair engines physically",
+      "Only answer one FAQ",
+      "Control classroom lights only"
+    ],
+    "answer": "Search the web, read papers, summarize findings, and compile reports",
+    "category": "Autonomous AI Systems"
+  },
+  {
+    "id": 26,
+    "question": "Autonomous AI systems combine:",
+    "options": [
+      "Perception, planning, and action",
+      "Typing, printing, and scanning",
+      "Gaming, drawing, and music",
+      "Charging, cooling, and storage"
+    ],
+    "answer": "Perception, planning, and action",
+    "category": "Autonomous AI Systems"
+  },
+  {
+    "id": 27,
+    "question": "Task decomposition means:",
+    "options": [
+      "Breaking a big task into smaller manageable steps",
+      "Combining all tasks into one",
+      "Removing the goal",
+      "Repeating the same action"
+    ],
+    "answer": "Breaking a big task into smaller manageable steps",
+    "category": "Multi-step Thinking"
+  },
+  {
+    "id": 28,
+    "question": "Planning means:",
+    "options": [
+      "Deciding the order and method for each step",
+      "Skipping all steps",
+      "Only displaying the result",
+      "Deleting previous results"
+    ],
+    "answer": "Deciding the order and method for each step",
+    "category": "Multi-step Thinking"
+  },
+  {
+    "id": 29,
+    "question": "Execution means:",
+    "options": [
+      "Carrying out each step using the right tool or skill",
+      "Stopping before starting",
+      "Only reviewing the goal",
+      "Changing the task name"
+    ],
+    "answer": "Carrying out each step using the right tool or skill",
+    "category": "Multi-step Thinking"
+  },
+  {
+    "id": 30,
+    "question": "A feedback loop means:",
+    "options": [
+      "Reviewing results and adjusting the plan if needed",
+      "Ignoring the output",
+      "Repeating without checking",
+      "Removing all steps"
+    ],
+    "answer": "Reviewing results and adjusting the plan if needed",
+    "category": "Multi-step Thinking"
+  },
+  {
+    "id": 31,
+    "question": "The trip planner example's user goal is:",
+    "options": [
+      "Plan my Goa trip",
+      "Build a website",
+      "Write a research paper",
+      "Buy a computer"
+    ],
+    "answer": "Plan my Goa trip",
+    "category": "Multi-step Thinking"
+  },
+  {
+    "id": 32,
+    "question": "After searching for flights, the trip planner:",
+    "options": [
+      "Compares hotels",
+      "Deletes the itinerary",
+      "Writes code",
+      "Books a classroom"
+    ],
+    "answer": "Compares hotels",
+    "category": "Multi-step Thinking"
+  },
+  {
+    "id": 33,
+    "question": "The trip planner generates a total:",
+    "options": [
+      "Trip budget",
+      "Password",
+      "Game score",
+      "Database server"
+    ],
+    "answer": "Trip budget",
+    "category": "Multi-step Thinking"
+  },
+  {
+    "id": 34,
+    "question": "Which is a healthcare application?",
+    "options": [
+      "Assisting with patient diagnosis and appointment scheduling",
+      "Designing games only",
+      "Managing traffic lights only",
+      "Creating playlists"
+    ],
+    "answer": "Assisting with patient diagnosis and appointment scheduling",
+    "category": "Real-world Applications"
+  },
+  {
+    "id": 35,
+    "question": "Which business tasks can Agentic AI automate?",
+    "options": [
+      "Workflows, reports, and email management",
+      "Office decoration",
+      "Photo printing",
+      "Hardware assembly only"
+    ],
+    "answer": "Workflows, reports, and email management",
+    "category": "Real-world Applications"
+  },
+  {
+    "id": 36,
+    "question": "Which coding example is named in the PDF?",
+    "options": [
+      "GitHub Copilot",
+      "Calculator",
+      "Web browser",
+      "Spreadsheet"
+    ],
+    "answer": "GitHub Copilot",
+    "category": "Real-world Applications"
+  },
+  {
+    "id": 37,
+    "question": "Siri and Alexa can help manage:",
+    "options": [
+      "Tasks and schedules",
+      "Only computer hardware",
+      "Only medical operations",
+      "Only cyberattacks"
+    ],
+    "answer": "Tasks and schedules",
+    "category": "Real-world Applications"
+  },
+  {
+    "id": 38,
+    "question": "In cybersecurity, Agentic AI may:",
+    "options": [
+      "Detect threats, block attacks, and monitor systems",
+      "Compare hotel prices",
+      "Plan holidays",
+      "Build an itinerary"
+    ],
+    "answer": "Detect threats, block attacks, and monitor systems",
+    "category": "Real-world Applications"
+  },
+  {
+    "id": 39,
+    "question": "Which is a benefit of Agentic AI?",
+    "options": [
+      "Faster automation",
+      "Guaranteed perfect decisions",
+      "No security needs",
+      "No possibility of failure"
+    ],
+    "answer": "Faster automation",
+    "category": "Benefits and Challenges"
+  },
+  {
+    "id": 40,
+    "question": "AI can improve productivity by:",
+    "options": [
+      "Handling repetitive work so people can focus on creativity",
+      "Preventing creative work",
+      "Removing every human role",
+      "Refusing tasks"
+    ],
+    "answer": "Handling repetitive work so people can focus on creativity",
+    "category": "Benefits and Challenges"
+  },
+  {
+    "id": 41,
+    "question": "24/7 availability means:",
+    "options": [
+      "Operating continuously without breaks",
+      "Working for 24 minutes",
+      "Working only during class",
+      "Taking hourly breaks"
+    ],
+    "answer": "Operating continuously without breaks",
+    "category": "Benefits and Challenges"
+  },
+  {
+    "id": 42,
+    "question": "Scalability means:",
+    "options": [
+      "Handling many tasks simultaneously",
+      "Doing only one task ever",
+      "Reducing users to zero",
+      "Making a computer larger"
+    ],
+    "answer": "Handling many tasks simultaneously",
+    "category": "Benefits and Challenges"
+  },
+  {
+    "id": 43,
+    "question": "Which is an ethical challenge?",
+    "options": [
+      "AI may make biased or unfair decisions",
+      "AI always works without errors",
+      "AI never uses data",
+      "AI cannot affect people"
+    ],
+    "answer": "AI may make biased or unfair decisions",
+    "category": "Benefits and Challenges"
+  },
+  {
+    "id": 44,
+    "question": "A reliability challenge is that:",
+    "options": [
+      "Agents can fail or behave unexpectedly",
+      "Agents always produce perfect results",
+      "Agents never need testing",
+      "Agents cannot perform tasks"
+    ],
+    "answer": "Agents can fail or behave unexpectedly",
+    "category": "Benefits and Challenges"
+  },
+  {
+    "id": 45,
+    "question": "Why is data privacy a challenge?",
+    "options": [
+      "Agents may need large amounts of data, creating security risks",
+      "They never use information",
+      "They only use weather data",
+      "They cannot store context"
+    ],
+    "answer": "Agents may need large amounts of data, creating security risks",
+    "category": "Benefits and Challenges"
+  },
+  {
+    "id": 46,
+    "question": "Why is human supervision important?",
+    "options": [
+      "Critical tasks may require oversight",
+      "AI never makes mistakes",
+      "Humans cannot understand AI",
+      "Agents should control every decision"
+    ],
+    "answer": "Critical tasks may require oversight",
+    "category": "Benefits and Challenges"
+  },
+  {
+    "id": 47,
+    "question": "Which career is listed in the PDF?",
+    "options": [
+      "AI Agent Developer",
+      "Car mechanic only",
+      "Cable installer only",
+      "Printer operator"
+    ],
+    "answer": "AI Agent Developer",
+    "category": "Future of Agentic AI"
+  },
+  {
+    "id": 48,
+    "question": "Multi-agent collaboration means:",
+    "options": [
+      "Multiple AI agents working together to solve complex problems",
+      "One chatbot repeating a reply",
+      "Users sharing a keyboard",
+      "A computer without software"
+    ],
+    "answer": "Multiple AI agents working together to solve complex problems",
+    "category": "Future of Agentic AI"
+  },
+  {
+    "id": 49,
+    "question": "Which task appears in the PDF homework?",
+    "options": [
+      "Design an AI agent and describe its goal, steps, and tools",
+      "Build a physical robot in one hour",
+      "Memorize every programming language",
+      "Write a social post"
+    ],
+    "answer": "Design an AI agent and describe its goal, steps, and tools",
+    "category": "Activity and Homework"
+  },
+  {
+    "id": 50,
+    "question": "Which statement summarizes Agentic AI?",
+    "options": [
+      "It can observe, decide, and act toward a goal",
+      "It only answers and cannot act",
+      "It is the same as a FAQ bot",
+      "It does not need planning"
+    ],
+    "answer": "It can observe, decide, and act toward a goal",
+    "category": "Key Takeaways"
+  }
+]
