@@ -1,602 +1,602 @@
 [
   {
     "id": 1,
-    "question": "What is Agentic AI?",
+    "question": "What is Artificial Intelligence?",
     "options": [
-      "AI that observes, decides, and acts to achieve a goal",
-      "AI that only stores data",
-      "A programming language",
-      "A computer part"
+      "The ability of machines to perform tasks that normally require human intelligence",
+      "A hardware device that only stores and plays back recorded sound files",
+      "A database system that organizes written documents alphabetically",
+      "A programming framework built exclusively for web browsers"
     ],
-    "answer": "AI that observes, decides, and acts to achieve a goal",
-    "category": "Introduction to Agentic AI"
+    "answer": "The ability of machines to perform tasks that normally require human intelligence",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 2,
-    "question": "What is the key idea of Agentic AI?",
+    "question": "What is the overall three-stage flow of an AI Voice Assistant?",
     "options": [
-      "AI that acts, not just answers",
-      "AI that only displays images",
-      "AI that never uses input",
-      "AI that only stores files"
+      "Listen, Think, Speak",
+      "Type, Compile, Print",
+      "Scan, Index, Delete",
+      "Upload, Compress, Download"
     ],
-    "answer": "AI that acts, not just answers",
-    "category": "Introduction to Agentic AI"
+    "answer": "Listen, Think, Speak",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 3,
-    "question": "Traditional AI mainly responds to:",
+    "question": "Which of the following is NOT a core capability of a Personal AI Voice Assistant?",
     "options": [
-      "A single input",
-      "Many independent goals",
-      "Physical movement",
-      "Every task without input"
+      "Translate written PDFs into spreadsheets automatically",
+      "Listen to the user's voice",
+      "Understand spoken questions",
+      "Generate intelligent responses using Gemini and speak back"
     ],
-    "answer": "A single input",
-    "category": "Introduction to Agentic AI"
+    "answer": "Translate written PDFs into spreadsheets automatically",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 4,
-    "question": "Agentic AI is generally:",
+    "question": "What is Step 1 in building the Personal AI Voice Assistant?",
     "options": [
-      "Goal-driven and self-directed",
-      "Only reactive",
-      "A static database",
-      "A hardware device"
+      "Turning voice into text",
+      "Converting written text into spoken audio",
+      "Training a new language model from scratch",
+      "Storing responses inside a vector database"
     ],
-    "answer": "Goal-driven and self-directed",
-    "category": "Introduction to Agentic AI"
+    "answer": "Turning voice into text",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 5,
-    "question": "What is an AI agent?",
+    "question": "What does STT stand for in the context of AI Voice Assistants?",
     "options": [
-      "A system that observes, decides, and acts",
-      "A monitor",
-      "A fixed FAQ page",
-      "A keyboard"
+      "Speech-to-Text",
+      "Signal-to-Tone",
+      "System-Text-Transfer",
+      "Sound-Tracking-Tool"
     ],
-    "answer": "A system that observes, decides, and acts",
-    "category": "AI Agents"
+    "answer": "Speech-to-Text",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 6,
-    "question": "What is the first stage in the agent cycle?",
+    "question": "Which technology is used in the Voice Assistant project to convert spoken audio into recognized text?",
     "options": [
-      "Observe",
-      "Act",
-      "Decide",
-      "Report"
+      "Gemini Audio Input",
+      "gTTS (Google Text-to-Speech)",
+      "ChromaDB",
+      "FAISS"
     ],
-    "answer": "Observe",
-    "category": "AI Agents"
+    "answer": "Gemini Audio Input",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 7,
-    "question": "What happens during observation?",
+    "question": "In Step 1, what sits between the user speaking and the recognized text?",
     "options": [
-      "The agent reads input from the user or environment",
-      "It executes the final task",
-      "It deletes the goal",
-      "It shuts down"
+      "Audio signal",
+      "Vector embedding",
+      "Prompt template",
+      "Text-to-Speech engine"
     ],
-    "answer": "The agent reads input from the user or environment",
-    "category": "AI Agents"
+    "answer": "Audio signal",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 8,
-    "question": "What happens during the decide stage?",
+    "question": "What is sent as the input to the Gemini LLM in Step 2?",
     "options": [
-      "The agent selects an action using reasoning or logic",
-      "It prints a report only",
-      "It ignores the input",
-      "It stops permanently"
+      "The recognized text",
+      "The final spoken audio file",
+      "A company HR policy manual",
+      "A list of database credentials"
     ],
-    "answer": "The agent selects an action using reasoning or logic",
-    "category": "AI Agents"
+    "answer": "The recognized text",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 9,
-    "question": "What happens during the act stage?",
+    "question": "Which Gemini model is specified in Step 2 for generating responses in the Voice Assistant project?",
     "options": [
-      "The agent executes tasks to achieve the goal",
-      "It only reads input",
-      "It chooses a username",
-      "It waits without acting"
+      "Gemini Flash",
+      "Gemini Nano Audio",
+      "Gemini Vector",
+      "Gemini Voice Pro"
     ],
-    "answer": "The agent executes tasks to achieve the goal",
-    "category": "AI Agents"
+    "answer": "Gemini Flash",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 10,
-    "question": "Goal-oriented means:",
+    "question": "Which technology interface is used in Step 2 to connect with Gemini?",
     "options": [
-      "Working toward a defined objective",
-      "Working without a purpose",
-      "Repeating random actions",
-      "Avoiding all tasks"
+      "Gemini API",
+      "gTTS Engine",
+      "Microphone Driver",
+      "Pinecone Client"
     ],
-    "answer": "Working toward a defined objective",
-    "category": "AI Agents"
+    "answer": "Gemini API",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 11,
-    "question": "Adaptable means:",
+    "question": "What does the Voice Assistant project use to turn Gemini's written response into spoken audio?",
     "options": [
-      "Adjusting plans based on new information",
-      "Never changing a plan",
-      "Only using one step",
-      "Ignoring feedback"
+      "gTTS (Google Text-to-Speech)",
+      "Gemini Audio Input",
+      "Cosine similarity search",
+      "LangChain document loader"
     ],
-    "answer": "Adjusting plans based on new information",
-    "category": "AI Agents"
+    "answer": "gTTS (Google Text-to-Speech)",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 12,
-    "question": "Autonomous means:",
+    "question": "What is the role of Text-to-Speech (TTS) in Step 3?",
     "options": [
-      "Acting with little or no human intervention",
-      "Needing instructions for every tiny action",
-      "Never making decisions",
-      "Only showing text"
+      "It converts AI-generated text into spoken audio",
+      "It converts the user's microphone recording into written text",
+      "It splits long PDFs into smaller searchable chunks",
+      "It verifies whether an LLM answer is factually accurate"
     ],
-    "answer": "Acting with little or no human intervention",
-    "category": "AI Agents"
+    "answer": "It converts AI-generated text into spoken audio",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 13,
-    "question": "Multi-step means:",
+    "question": "In the Listen–Think–Speak voice assistant pipeline, which stage contains 'Microphone Records Audio'?",
     "options": [
-      "Breaking complex tasks into smaller steps",
-      "Doing one action only",
-      "Repeating one question",
-      "Avoiding planning"
+      "1 · Listen",
+      "2 · Think",
+      "3 · Speak",
+      "4 · Store"
     ],
-    "answer": "Breaking complex tasks into smaller steps",
-    "category": "AI Agents"
+    "answer": "1 · Listen",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 14,
-    "question": "Which is an AI agent example in the PDF?",
+    "question": "What is the output of the '2 · Think' stage that feeds into '3 · Speak'?",
     "options": [
-      "AI travel planner",
-      "Keyboard",
-      "Monitor",
-      "Calculator"
+      "Text response",
+      "Audio waveform",
+      "Vector database index",
+      "Microphone stream"
     ],
-    "answer": "AI travel planner",
-    "category": "AI Agents"
+    "answer": "Text response",
+    "category": "AI Voice Assistants"
   },
   {
     "id": 15,
-    "question": "The primary role of a chatbot is to:",
+    "question": "What does LLM stand for?",
     "options": [
-      "Answer user queries",
-      "Take actions to achieve goals",
-      "Drive a car",
-      "Manage a supply chain"
+      "Large Language Model",
+      "Linear Logic Machine",
+      "Layered Learning Module",
+      "Live Language Memory"
     ],
-    "answer": "Answer user queries",
-    "category": "AI Agents vs Chatbots"
+    "answer": "Large Language Model",
+    "category": "Large Language Models (LLMs)"
   },
   {
     "id": 16,
-    "question": "The primary role of an AI agent is to:",
+    "question": "How do Large Language Models generate text?",
     "options": [
-      "Take actions to achieve goals",
-      "Only answer FAQs",
-      "Display a welcome message",
-      "Show the time"
+      "They predict the next word based on patterns learned during training",
+      "They search the live internet for every single word",
+      "They read private company files directly without any setup",
+      "They retrieve exact answers from a fixed spreadsheet"
     ],
-    "answer": "Take actions to achieve goals",
-    "category": "AI Agents vs Chatbots"
+    "answer": "They predict the next word based on patterns learned during training",
+    "category": "Large Language Models (LLMs)"
   },
   {
     "id": 17,
-    "question": "A chatbot is mostly:",
+    "question": "Which company develops the Gemini LLM?",
     "options": [
-      "Reactive",
-      "Proactive and goal-driven",
-      "Fully autonomous",
-      "Always multi-agent"
+      "Google DeepMind",
+      "OpenAI",
+      "Anthropic",
+      "Meta AI"
     ],
-    "answer": "Reactive",
-    "category": "AI Agents vs Chatbots"
+    "answer": "Google DeepMind",
+    "category": "Large Language Models (LLMs)"
   },
   {
     "id": 18,
-    "question": "An AI agent can maintain:",
+    "question": "Which LLM is developed by Anthropic?",
     "options": [
-      "Context over steps",
-      "Only screen brightness",
-      "No information",
-      "Only a fixed FAQ list"
+      "Claude",
+      "Llama",
+      "ChatGPT",
+      "Gemini"
     ],
-    "answer": "Context over steps",
-    "category": "AI Agents vs Chatbots"
+    "answer": "Claude",
+    "category": "Large Language Models (LLMs)"
   },
   {
     "id": 19,
-    "question": "A basic chatbot commonly uses:",
+    "question": "What is meant by a standalone LLM's 'Knowledge Cutoff'?",
     "options": [
-      "Single-step question and answer",
-      "Multi-step planning and execution",
-      "Independent workflow execution",
-      "Continuous road control"
+      "It is trained up to a fixed date and does not know events after training",
+      "It stops generating answers after a fixed number of users log in",
+      "It can only read documents shorter than 1000 characters",
+      "It automatically deletes its memory every midnight"
     ],
-    "answer": "Single-step question and answer",
-    "category": "AI Agents vs Chatbots"
+    "answer": "It is trained up to a fixed date and does not know events after training",
+    "category": "Large Language Models (LLMs)"
   },
   {
     "id": 20,
-    "question": "Which is a chatbot example from the PDF?",
+    "question": "What is an LLM hallucination?",
     "options": [
-      "Customer FAQ bot",
-      "AI travel planner",
-      "Coding agent",
-      "Research assistant"
+      "Generating confident but factually wrong answers",
+      "Refusing to answer questions about private files",
+      "Speaking too slowly during Text-to-Speech playback",
+      "Breaking a document into overlapping text chunks"
     ],
-    "answer": "Customer FAQ bot",
-    "category": "AI Agents vs Chatbots"
+    "answer": "Generating confident but factually wrong answers",
+    "category": "Large Language Models (LLMs)"
   },
   {
     "id": 21,
-    "question": "Autonomy in AI is the ability to:",
+    "question": "Why does a standalone LLM fail when asked 'What is today's exchange rate?'",
     "options": [
-      "Make decisions and complete tasks independently",
-      "Display colourful screens",
-      "Store files only",
-      "Connect a mouse"
+      "It has no internet access or real-time information by default",
+      "It cannot understand numerical questions",
+      "It lacks a Text-to-Speech engine",
+      "It only supports Meta AI's Llama format"
     ],
-    "answer": "Make decisions and complete tasks independently",
-    "category": "Autonomous AI Systems"
+    "answer": "It has no internet access or real-time information by default",
+    "category": "Large Language Models (LLMs)"
   },
   {
     "id": 22,
-    "question": "Autonomous systems do not need:",
+    "question": "What does RAG stand for?",
     "options": [
-      "Continuous human guidance",
-      "A goal",
-      "Input from the environment",
-      "A task"
+      "Retrieval-Augmented Generation",
+      "Automated Reasoning Graph",
+      "Rapid Audio Generation",
+      "Recursive API Gateway"
     ],
-    "answer": "Continuous human guidance",
-    "category": "Autonomous AI Systems"
+    "answer": "Retrieval-Augmented Generation",
+    "category": "Introduction to RAG"
   },
   {
     "id": 23,
-    "question": "A self-driving car continuously observes:",
+    "question": "In the exam analogy for AI systems, a RAG-based AI is compared to what?",
     "options": [
-      "The road",
-      "A shopping list",
-      "A music playlist",
-      "A classroom timetable"
+      "An open-book exam",
+      "A closed-book exam",
+      "An oral debate without notes",
+      "A timed typing test"
     ],
-    "answer": "The road",
-    "category": "Autonomous AI Systems"
+    "answer": "An open-book exam",
+    "category": "Introduction to RAG"
   },
   {
     "id": 24,
-    "question": "An AI support workflow can:",
+    "question": "How does RAG allow an LLM to answer using an organization's internal knowledge base?",
     "options": [
-      "Handle complaints, escalate issues, and update databases",
-      "Only play music",
-      "Only print documents",
-      "Only draw pictures"
+      "By referencing external documents before generating a response without retraining the model",
+      "By permanently retraining the entire LLM every time a file changes",
+      "By replacing the LLM with a keyword spreadsheet",
+      "By restricting users to asking only closed-book questions"
     ],
-    "answer": "Handle complaints, escalate issues, and update databases",
-    "category": "Autonomous AI Systems"
+    "answer": "By referencing external documents before generating a response without retraining the model",
+    "category": "Introduction to RAG"
   },
   {
     "id": 25,
-    "question": "An AI research assistant may:",
+    "question": "What is Step 2 in the step-by-step RAG flow after the user asks a question?",
     "options": [
-      "Search the web, read papers, summarize findings, and compile reports",
-      "Repair engines physically",
-      "Only answer one FAQ",
-      "Control classroom lights only"
+      "System searches the Document Store using embedding similarity search",
+      "The assistant converts the final answer into audio via gTTS",
+      "The LLM immediately answers from its training memory",
+      "The user manually rewrites the HR Policy Manual"
     ],
-    "answer": "Search the web, read papers, summarize findings, and compile reports",
-    "category": "Autonomous AI Systems"
+    "answer": "System searches the Document Store using embedding similarity search",
+    "category": "Introduction to RAG"
   },
   {
     "id": 26,
-    "question": "Autonomous AI systems combine:",
+    "question": "In the RAG step-by-step flow, what does the LLM receive in Step 4?",
     "options": [
-      "Perception, planning, and action",
-      "Typing, printing, and scanning",
-      "Gaming, drawing, and music",
-      "Charging, cooling, and storage"
+      "The user's question plus the retrieved context",
+      "Only the raw PDF file name",
+      "Only the microphone audio waveform",
+      "A list of unrelated documents from training data"
     ],
-    "answer": "Perception, planning, and action",
-    "category": "Autonomous AI Systems"
+    "answer": "The user's question plus the retrieved context",
+    "category": "Introduction to RAG"
   },
   {
     "id": 27,
-    "question": "Task decomposition means:",
+    "question": "In an Enterprise HR Policy Assistant using RAG, what is the first processing step after an employee asks a question?",
     "options": [
-      "Breaking a big task into smaller manageable steps",
-      "Combining all tasks into one",
-      "Removing the goal",
-      "Repeating the same action"
+      "Converting the question into a vector (query embedding) using an embedding model",
+      "Generating the final human-friendly response with the LLM",
+      "Deleting older versions of the HR policy PDF",
+      "Converting the text answer into spoken audio"
     ],
-    "answer": "Breaking a big task into smaller manageable steps",
-    "category": "Multi-step Thinking"
+    "answer": "Converting the question into a vector (query embedding) using an embedding model",
+    "category": "Introduction to RAG"
   },
   {
     "id": 28,
-    "question": "Planning means:",
+    "question": "Compared to a normal LLM, how does a RAG-based system handle explainability?",
     "options": [
-      "Deciding the order and method for each step",
-      "Skipping all steps",
-      "Only displaying the result",
-      "Deleting previous results"
+      "It can cite the exact document or section used for the answer",
+      "It hides all source documents from the user",
+      "It only displays confidence scores without references",
+      "It cannot explain any answer it generates"
     ],
-    "answer": "Deciding the order and method for each step",
-    "category": "Multi-step Thinking"
+    "answer": "It can cite the exact document or section used for the answer",
+    "category": "Introduction to RAG"
   },
   {
     "id": 29,
-    "question": "Execution means:",
+    "question": "How is a RAG system customized for updated company information?",
     "options": [
-      "Carrying out each step using the right tool or skill",
-      "Stopping before starting",
-      "Only reviewing the goal",
-      "Changing the task name"
+      "By updating the document store",
+      "By running expensive model fine-tuning every day",
+      "By switching from English to audio input",
+      "By rewriting the neural network from scratch"
     ],
-    "answer": "Carrying out each step using the right tool or skill",
-    "category": "Multi-step Thinking"
+    "answer": "By updating the document store",
+    "category": "Introduction to RAG"
   },
   {
     "id": 30,
-    "question": "A feedback loop means:",
+    "question": "Which RAG component reads PDFs, Word documents, websites, and spreadsheets into processable text?",
     "options": [
-      "Reviewing results and adjusting the plan if needed",
-      "Ignoring the output",
-      "Repeating without checking",
-      "Removing all steps"
+      "Document Loader",
+      "Retriever",
+      "Ranker",
+      "Text-to-Speech Engine"
     ],
-    "answer": "Reviewing results and adjusting the plan if needed",
-    "category": "Multi-step Thinking"
+    "answer": "Document Loader",
+    "category": "RAG Components & Architecture"
   },
   {
     "id": 31,
-    "question": "The trip planner example's user goal is:",
+    "question": "What is the typical chunk size recommended for Chunking (Text Splitting) in RAG?",
     "options": [
-      "Plan my Goa trip",
-      "Build a website",
-      "Write a research paper",
-      "Buy a computer"
+      "500–1000 characters",
+      "10–25 characters",
+      "50,000–100,000 characters",
+      "1–2 characters"
     ],
-    "answer": "Plan my Goa trip",
-    "category": "Multi-step Thinking"
+    "answer": "500–1000 characters",
+    "category": "RAG Components & Architecture"
   },
   {
     "id": 32,
-    "question": "After searching for flights, the trip planner:",
+    "question": "What are embeddings in a RAG system?",
     "options": [
-      "Compares hotels",
-      "Deletes the itinerary",
-      "Writes code",
-      "Books a classroom"
+      "Mathematical vectors that represent the meaning of text",
+      "Audio files generated by a Text-to-Speech engine",
+      "HTML tags used to style web pages",
+      "Encrypted passwords for accessing HR policies"
     ],
-    "answer": "Compares hotels",
-    "category": "Multi-step Thinking"
+    "answer": "Mathematical vectors that represent the meaning of text",
+    "category": "RAG Components & Architecture"
   },
   {
     "id": 33,
-    "question": "The trip planner generates a total:",
+    "question": "Which of the following is a set of Vector Database examples used in RAG systems?",
     "options": [
-      "Trip budget",
-      "Password",
-      "Game score",
-      "Database server"
+      "FAISS, ChromaDB, Pinecone",
+      "gTTS, Gemini Flash, Claude",
+      "HTML, CSS, JavaScript",
+      "MySQL, Excel, Notepad"
     ],
-    "answer": "Trip budget",
-    "category": "Multi-step Thinking"
+    "answer": "FAISS, ChromaDB, Pinecone",
+    "category": "RAG Components & Architecture"
   },
   {
     "id": 34,
-    "question": "Which is a healthcare application?",
+    "question": "Which similarity measure does the Retriever component use to find the most relevant chunks in the vector database?",
     "options": [
-      "Assisting with patient diagnosis and appointment scheduling",
-      "Designing games only",
-      "Managing traffic lights only",
-      "Creating playlists"
+      "Cosine similarity",
+      "Alphabetical sorting",
+      "File size comparison",
+      "Timestamp order"
     ],
-    "answer": "Assisting with patient diagnosis and appointment scheduling",
-    "category": "Real-world Applications"
+    "answer": "Cosine similarity",
+    "category": "RAG Components & Architecture"
   },
   {
     "id": 35,
-    "question": "Which business tasks can Agentic AI automate?",
+    "question": "What is the role of the LLM component at the end of a RAG pipeline?",
     "options": [
-      "Workflows, reports, and email management",
-      "Office decoration",
-      "Photo printing",
-      "Hardware assembly only"
+      "It takes retrieved context plus the user question and generates a grounded answer",
+      "It converts PDF files directly into numerical vectors",
+      "It records the user's voice through a microphone",
+      "It manages automated database re-indexing schedules"
     ],
-    "answer": "Workflows, reports, and email management",
-    "category": "Real-world Applications"
+    "answer": "It takes retrieved context plus the user question and generates a grounded answer",
+    "category": "RAG Components & Architecture"
   },
   {
     "id": 36,
-    "question": "Which coding example is named in the PDF?",
+    "question": "In a RAG architecture, which component comes immediately after the Retriever to order the top N documents?",
     "options": [
-      "GitHub Copilot",
-      "Calculator",
-      "Web browser",
-      "Spreadsheet"
+      "Ranker",
+      "Document Loader",
+      "gTTS Engine",
+      "Microphone"
     ],
-    "answer": "GitHub Copilot",
-    "category": "Real-world Applications"
+    "answer": "Ranker",
+    "category": "RAG Components & Architecture"
   },
   {
     "id": 37,
-    "question": "Siri and Alexa can help manage:",
+    "question": "What is LangChain?",
     "options": [
-      "Tasks and schedules",
-      "Only computer hardware",
-      "Only medical operations",
-      "Only cyberattacks"
+      "An open-source framework for building applications powered by Large Language Models",
+      "A proprietary voice recording device created by Google",
+      "A vector database optimized for storing video files",
+      "A commercial LLM developed by Anthropic"
     ],
-    "answer": "Tasks and schedules",
-    "category": "Real-world Applications"
+    "answer": "An open-source framework for building applications powered by Large Language Models",
+    "category": "LangChain"
   },
   {
     "id": 38,
-    "question": "In cybersecurity, Agentic AI may:",
+    "question": "What do 'Chains' do in LangChain?",
     "options": [
-      "Detect threats, block attacks, and monitor systems",
-      "Compare hotel prices",
-      "Plan holidays",
-      "Build an itinerary"
+      "Link multiple AI steps together into a pipeline, such as Retrieve → Summarise → Answer",
+      "Encrypt user passwords inside a blockchain ledger",
+      "Prevent LLMs from connecting to external APIs",
+      "Convert spoken audio directly into vector embeddings"
     ],
-    "answer": "Detect threats, block attacks, and monitor systems",
-    "category": "Real-world Applications"
+    "answer": "Link multiple AI steps together into a pipeline, such as Retrieve → Summarise → Answer",
+    "category": "LangChain"
   },
   {
     "id": 39,
-    "question": "Which is a benefit of Agentic AI?",
+    "question": "What is the purpose of 'Memory' in LangChain?",
     "options": [
-      "Faster automation",
-      "Guaranteed perfect decisions",
-      "No security needs",
-      "No possibility of failure"
+      "It allows applications to remember past conversations for conversational context",
+      "It permanently increases the LLM's training cutoff date",
+      "It replaces the need for a vector database in RAG",
+      "It stores microphone audio waveforms for playback"
     ],
-    "answer": "Faster automation",
-    "category": "Benefits and Challenges"
+    "answer": "It allows applications to remember past conversations for conversational context",
+    "category": "LangChain"
   },
   {
     "id": 40,
-    "question": "AI can improve productivity by:",
+    "question": "Which LangChain feature lets you connect LLMs to web search, databases, APIs, and calculators?",
     "options": [
-      "Handling repetitive work so people can focus on creativity",
-      "Preventing creative work",
-      "Removing every human role",
-      "Refusing tasks"
+      "Tool Integration",
+      "Prompt Management",
+      "Text Splitting",
+      "Vector Storage"
     ],
-    "answer": "Handling repetitive work so people can focus on creativity",
-    "category": "Benefits and Challenges"
+    "answer": "Tool Integration",
+    "category": "LangChain"
   },
   {
     "id": 41,
-    "question": "24/7 availability means:",
+    "question": "Which of these lists contains LLMs supported by LangChain?",
     "options": [
-      "Operating continuously without breaks",
-      "Working for 24 minutes",
-      "Working only during class",
-      "Taking hourly breaks"
+      "OpenAI GPT, Google Gemini, Anthropic Claude, Ollama, Groq",
+      "FAISS, ChromaDB, Pinecone, Weaviate",
+      "gTTS, STT, API, PDF",
+      "Windows, Linux, macOS, Android"
     ],
-    "answer": "Operating continuously without breaks",
-    "category": "Benefits and Challenges"
+    "answer": "OpenAI GPT, Google Gemini, Anthropic Claude, Ollama, Groq",
+    "category": "LangChain"
   },
   {
     "id": 42,
-    "question": "Scalability means:",
+    "question": "Which sequence correctly represents the 6 roles of LangChain in RAG applications?",
     "options": [
-      "Handling many tasks simultaneously",
-      "Doing only one task ever",
-      "Reducing users to zero",
-      "Making a computer larger"
+      "Document Loading → Text Splitting → Embedding Generation → Vector Storage → Retrieval → Response Generation",
+      "Response Generation → Retrieval → Vector Storage → Embedding Generation → Text Splitting → Document Loading",
+      "Audio Recording → Speech-to-Text → Text Splitting → Vector Storage → Text-to-Speech → Playback",
+      "Text Splitting → Document Loading → Retrieval → Response Generation → Embedding Generation → Vector Storage"
     ],
-    "answer": "Handling many tasks simultaneously",
-    "category": "Benefits and Challenges"
+    "answer": "Document Loading → Text Splitting → Embedding Generation → Vector Storage → Retrieval → Response Generation",
+    "category": "LangChain"
   },
   {
     "id": 43,
-    "question": "Which is an ethical challenge?",
+    "question": "Why does RAG reduce hallucinations in enterprise AI applications?",
     "options": [
-      "AI may make biased or unfair decisions",
-      "AI always works without errors",
-      "AI never uses data",
-      "AI cannot affect people"
+      "Answers are grounded in actual retrieved documents instead of guesswork",
+      "It prevents the LLM from using any language patterns",
+      "It disables all private data access for security",
+      "It forces the model to only answer yes or no"
     ],
-    "answer": "AI may make biased or unfair decisions",
-    "category": "Benefits and Challenges"
+    "answer": "Answers are grounded in actual retrieved documents instead of guesswork",
+    "category": "RAG Applications & Challenges"
   },
   {
     "id": 44,
-    "question": "A reliability challenge is that:",
+    "question": "In which real-world RAG application do lawyers search thousands of case files and contracts for precedents and clauses?",
     "options": [
-      "Agents can fail or behave unexpectedly",
-      "Agents always produce perfect results",
-      "Agents never need testing",
-      "Agents cannot perform tasks"
+      "Legal Document Search",
+      "Customer Support",
+      "HR Assistants",
+      "Healthcare Knowledge"
     ],
-    "answer": "Agents can fail or behave unexpectedly",
-    "category": "Benefits and Challenges"
+    "answer": "Legal Document Search",
+    "category": "RAG Applications & Challenges"
   },
   {
     "id": 45,
-    "question": "Why is data privacy a challenge?",
+    "question": "What happens in a RAG system when text chunks are made too small?",
     "options": [
-      "Agents may need large amounts of data, creating security risks",
-      "They never use information",
-      "They only use weather data",
-      "They cannot store context"
+      "Important context is lost",
+      "Too much irrelevant content is retrieved",
+      "The vector database becomes encrypted",
+      "The LLM switches to offline mode"
     ],
-    "answer": "Agents may need large amounts of data, creating security risks",
-    "category": "Benefits and Challenges"
+    "answer": "Important context is lost",
+    "category": "RAG Applications & Challenges"
   },
   {
     "id": 46,
-    "question": "Why is human supervision important?",
+    "question": "What chunk overlap tip is given to avoid poor chunking strategies in RAG?",
     "options": [
-      "Critical tasks may require oversight",
-      "AI never makes mistakes",
-      "Humans cannot understand AI",
-      "Agents should control every decision"
+      "Use 500–1000 character chunks with a 100-character overlap",
+      "Use 50-character chunks with zero overlap",
+      "Put the entire PDF into a single chunk",
+      "Use 10,000-character chunks with a 5,000-character overlap"
     ],
-    "answer": "Critical tasks may require oversight",
-    "category": "Benefits and Challenges"
+    "answer": "Use 500–1000 character chunks with a 100-character overlap",
+    "category": "RAG Applications & Challenges"
   },
   {
     "id": 47,
-    "question": "Which career is listed in the PDF?",
+    "question": "Which tip is recommended to handle 'Vector Database Management' when documents are updated?",
     "options": [
-      "AI Agent Developer",
-      "Car mechanic only",
-      "Cable installer only",
-      "Printer operator"
+      "Implement automated re-indexing pipelines for document updates",
+      "Retrain the base LLM every week from scratch",
+      "Disable similarity search during business hours",
+      "Store all updated files only as audio recordings"
     ],
-    "answer": "AI Agent Developer",
-    "category": "Future of Agentic AI"
+    "answer": "Implement automated re-indexing pipelines for document updates",
+    "category": "RAG Applications & Challenges"
   },
   {
     "id": 48,
-    "question": "Multi-agent collaboration means:",
+    "question": "What is Multi-Modal RAG?",
     "options": [
-      "Multiple AI agents working together to solve complex problems",
-      "One chatbot repeating a reply",
-      "Users sharing a keyboard",
-      "A computer without software"
+      "RAG systems that retrieve not just text, but also images, charts, videos, and audio",
+      "A system that only runs on two different operating systems",
+      "A chatbot that answers strictly from closed-book memory",
+      "A vector database limited to storing numerical spreadsheets"
     ],
-    "answer": "Multiple AI agents working together to solve complex problems",
-    "category": "Future of Agentic AI"
+    "answer": "RAG systems that retrieve not just text, but also images, charts, videos, and audio",
+    "category": "Future of RAG"
   },
   {
     "id": 49,
-    "question": "Which task appears in the PDF homework?",
+    "question": "What describes 'Agentic RAG'?",
     "options": [
-      "Design an AI agent and describe its goal, steps, and tools",
-      "Build a physical robot in one hour",
-      "Memorize every programming language",
-      "Write a social post"
+      "RAG-powered agents that autonomously search, retrieve, plan, and act to complete multi-step workflows",
+      "A simple FAQ bot that replies with static pre-written messages",
+      "A tool that only converts text responses into spoken MP3 files",
+      "A manual search bar that returns a list of web links to click"
     ],
-    "answer": "Design an AI agent and describe its goal, steps, and tools",
-    "category": "Activity and Homework"
+    "answer": "RAG-powered agents that autonomously search, retrieve, plan, and act to complete multi-step workflows",
+    "category": "Future of RAG"
   },
   {
     "id": 50,
-    "question": "Which statement summarizes Agentic AI?",
+    "question": "What role is RAG expected to play in future enterprise software?",
     "options": [
-      "It can observe, decide, and act toward a goal",
-      "It only answers and cannot act",
-      "It is the same as a FAQ bot",
-      "It does not need planning"
+      "RAG will be as fundamental to enterprise software as databases are today",
+      "RAG will be completely replaced by static FAQ pages within a year",
+      "RAG will only be used for gaming and music playlists",
+      "RAG will eliminate the need for any documents or knowledge bases"
     ],
-    "answer": "It can observe, decide, and act toward a goal",
-    "category": "Key Takeaways"
+    "answer": "RAG will be as fundamental to enterprise software as databases are today",
+    "category": "Future of RAG"
   }
 ]
